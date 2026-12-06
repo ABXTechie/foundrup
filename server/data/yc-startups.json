@@ -1,0 +1,1647 @@
+[
+ {
+  "name": "AlgoTest",
+  "domain": "algotest.in",
+  "city": "Delhi NCR",
+  "sector": "Fintech",
+  "stage": "Early",
+  "founded": 2021,
+  "teamSize": 40,
+  "yc": "Summer 2022",
+  "hiring": true,
+  "oneLiner": "Ecosystem for options trading in India",
+  "why": "YC Summer 2022, 40 people, hiring now. Enables Indian retail traders to use hedge‑fund‑grade algorithmic options trading technology.",
+  "tags": [
+   "Backend",
+   "Python",
+   "Data",
+   "Fintech",
+   "Infrastructure",
+   "ML",
+   "APIs"
+  ],
+  "source": "https://www.ycombinator.com/companies/algotest",
+  "founders": [
+   {
+    "name": "Raghav Malik",
+    "role": "Founder",
+    "education": [
+     "University of Waterloo",
+     "Columbia University"
+    ],
+    "pastCompanies": [],
+    "bio": "Former NY options market-maker turned HFT technologist building low-latency trading software for Indian firms.",
+    "linkedinUrl": "https://www.linkedin.com/in/raghav-malik-96a8932/",
+    "twitterUrl": "https://twitter.com/rogue_hft"
+   }
+  ]
+ },
+ {
+  "name": "Bolna AI",
+  "domain": "bolna.ai",
+  "city": "Bengaluru",
+  "sector": "AI",
+  "stage": "Early",
+  "teamSize": 21,
+  "yc": "Fall 2025",
+  "hiring": true,
+  "oneLiner": "Voice AI to enable India's next billion",
+  "why": "YC Fall 2025, 21 people, hiring now. Voice AI orchestration lets Indian enterprises automate massive call volumes, reducing cost and improving speed.",
+  "tags": [
+   "Backend",
+   "APIs",
+   "Python",
+   "Speech",
+   "Infrastructure",
+   "LLM"
+  ],
+  "source": "https://www.ycombinator.com/companies/bolna-ai",
+  "founders": [
+   {
+    "name": "Maitreya Wagh",
+    "role": "Co-founder & CEO",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "Engineer turned consultant turned AI founder, building total voice AI orchestration for India; enjoys sports and travel.",
+    "linkedinUrl": "https://www.linkedin.com/in/maitreya-wagh/",
+    "twitterUrl": "https://x.com/maitreya_wagh"
+   },
+   {
+    "name": "Prateek Sachan",
+    "role": "Co-founder & CTO",
+    "education": [],
+    "pastCompanies": [
+     "Zomato",
+     "Tata 1MG",
+     "BrowserStack",
+     "Atlassian"
+    ],
+    "bio": "Building voice API infrastructure platform; previously built and scaled Zomato, Tata 1MG, BrowserStack, and Atlassian.",
+    "linkedinUrl": "https://linkedin.com/in/prateek-sachan",
+    "twitterUrl": "https://x.com/xan_ps"
+   }
+  ],
+  "github": "https://github.com/bolna-ai"
+ },
+ {
+  "name": "Cardboard",
+  "domain": "cardboard.ai",
+  "city": "Bengaluru",
+  "sector": "AI",
+  "stage": "Early",
+  "founded": 2025,
+  "teamSize": 8,
+  "yc": "Winter 2026",
+  "hiring": true,
+  "oneLiner": "AI video editor (raw footage into finished videos)",
+  "why": "YC Winter 2026, 8 people, hiring now. AI automates video editing, turning raw footage into polished content for marketing and creators, saving time and effort.",
+  "tags": [
+   "Backend",
+   "Frontend",
+   "React",
+   "Node.js",
+   "Python",
+   "ML",
+   "LLM"
+  ],
+  "source": "https://www.ycombinator.com/companies/cardboard",
+  "founders": [
+   {
+    "name": "Saksham Aggarwal",
+    "role": "Co-founder & CEO",
+    "education": [
+     "BITS Pilani"
+    ],
+    "pastCompanies": [
+     "Iterate AI",
+     "PYOR",
+     "Flint"
+    ],
+    "bio": "Founder; CS at BITS Pilani; built AI products at Iterate AI; first engineer at PYOR; growth at Flint.",
+    "linkedinUrl": "https://linkedin.com/in/sakshamagg27",
+    "twitterUrl": "https://x.com/sxmawl"
+   },
+   {
+    "name": "Ishan Sharma",
+    "role": "Co-founder & CTO",
+    "education": [],
+    "pastCompanies": [
+     "HackerRank"
+    ],
+    "bio": "Full-stack engineer; 4.5 years at HackerRank leading 0→1 products; built Windows app with 5.7M downloads.",
+    "linkedinUrl": "https://www.linkedin.com/in/ishandeveloper",
+    "twitterUrl": "https://x.com/ishandeveloper"
+   }
+  ]
+ },
+ {
+  "name": "Clueso",
+  "domain": "clueso.io",
+  "city": "Bengaluru",
+  "sector": "SaaS",
+  "stage": "Early",
+  "founded": 2023,
+  "teamSize": 25,
+  "yc": "Winter 2023",
+  "hiring": false,
+  "oneLiner": "Create beautiful videos & docs for any product or process in minutes",
+  "why": "YC Winter 2023, 25 people. Transforming screen recordings into studio-quality videos automates costly instructional content creation.",
+  "tags": [
+   "Backend",
+   "Frontend",
+   "Python",
+   "ML",
+   "SaaS",
+   "Product"
+  ],
+  "source": "https://www.ycombinator.com/companies/clueso",
+  "founders": [
+   {
+    "name": "Akash Anand",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "Co‑founder & CEO focusing on AI‑driven video automation for marketing, support, sales, and training.",
+    "linkedinUrl": "https://www.linkedin.com/in/theakashanand/",
+    "twitterUrl": "https://twitter.com/realAkashAnand"
+   },
+   {
+    "name": "Neel Balar",
+    "role": "Founder",
+    "education": [
+     "IIT Madras"
+    ],
+    "pastCompanies": [],
+    "bio": "CBO; built a consumer note‑taking app; studied Engineering Design and Data Science at IIT Madras.",
+    "linkedinUrl": "https://www.linkedin.com/in/neelbalar7/",
+    "twitterUrl": "https://twitter.com/BalarNeel"
+   },
+   {
+    "name": "Prajwal Prakash",
+    "role": "Founder",
+    "education": [
+     "IIT Madras"
+    ],
+    "pastCompanies": [
+     "Adobe"
+    ],
+    "bio": "CTO; IIT Madras CS grad; interned at Adobe AI; co‑founded Desklamp and a quantum ML group.",
+    "linkedinUrl": "https://www.linkedin.com/in/prajwalprakash2000/"
+   }
+  ]
+ },
+ {
+  "name": "Cone",
+  "domain": "getcone.io",
+  "city": "Hyderabad",
+  "sector": "SaaS",
+  "stage": "Early",
+  "founded": 2022,
+  "teamSize": 8,
+  "yc": "Summer 2022",
+  "hiring": false,
+  "oneLiner": "Work operating system for professional service businesses",
+  "why": "YC Summer 2022, 8 people. Unifying accounting, proposals, tasks and payments into one AI‑driven platform simplifies professional service operations.",
+  "tags": [
+   "Backend",
+   "Python",
+   "ML",
+   "Payments",
+   "SaaS",
+   "Product"
+  ],
+  "source": "https://www.ycombinator.com/companies/cone",
+  "founders": [
+   {
+    "name": "Jahangir Mohammed",
+    "role": "Founder",
+    "education": [
+     "Stony Brook University"
+    ],
+    "pastCompanies": [
+     "Joveo"
+    ],
+    "bio": "Co‑founder of Cone; previously co‑founded Joveo, scaling it from 4 to 300 employees; held technical and product leadership roles.",
+    "linkedinUrl": "https://www.linkedin.com/in/jahangir27/"
+   },
+   {
+    "name": "Bharath Kumar Reddy",
+    "role": "Founder",
+    "education": [
+     "IIT Madras"
+    ],
+    "pastCompanies": [
+     "Rialtic",
+     "adaptive.team"
+    ],
+    "bio": "Co‑founder of Cone; former founding engineer at Rialtic building healthcare claims platform; co‑founded adaptive.team for OKR bots.",
+    "linkedinUrl": "https://www.linkedin.com/in/bharath-k-r",
+    "twitterUrl": "https://twitter.com/sunnylbk"
+   }
+  ]
+ },
+ {
+  "name": "Craze",
+  "domain": "craze.ai",
+  "city": "Mumbai",
+  "sector": "Consumer",
+  "stage": "Early",
+  "founded": 2022,
+  "teamSize": 8,
+  "yc": "Summer 2022",
+  "hiring": false,
+  "oneLiner": "The AI video platform where creatives make something people watch",
+  "why": "YC Summer 2022, 8 people. Creators need AI tools to quickly produce engaging video content for social media and ads.",
+  "tags": [
+   "Backend",
+   "Frontend",
+   "React",
+   "Node.js",
+   "ML",
+   "LLM"
+  ],
+  "source": "https://www.ycombinator.com/companies/craze",
+  "founders": [
+   {
+    "name": "Kabir Nagral",
+    "role": "Founder",
+    "education": [
+     "Harvard University"
+    ],
+    "pastCompanies": [],
+    "bio": "Co-founder and CEO; studied computer science at Harvard before dropping out to build Craze, an AI video platform.",
+    "linkedinUrl": "https://www.linkedin.com/in/kabirnagral/",
+    "twitterUrl": "https://twitter.com/kabirnagral"
+   },
+   {
+    "name": "Deepit Patil",
+    "role": "Founder",
+    "education": [
+     "IIT Delhi"
+    ],
+    "pastCompanies": [],
+    "bio": "Founder and CTO; studied Computational Mechanics at IIT Delhi before dropping out to build Craze, an AI video platform.",
+    "linkedinUrl": "https://www.linkedin.com/in/deepitpatil/",
+    "twitterUrl": "https://twitter.com/deepit_patil"
+   }
+  ]
+ },
+ {
+  "name": "DrDroid",
+  "domain": "drdroid.io",
+  "city": "Bengaluru",
+  "sector": "AI",
+  "stage": "Early",
+  "founded": 2022,
+  "teamSize": 8,
+  "yc": "Winter 2023",
+  "hiring": false,
+  "oneLiner": "Your best friend in production.",
+  "why": "YC Winter 2023, 8 people. Automating triage and remediation lets engineering teams fix issues faster and cut on‑call escalations.",
+  "tags": [
+   "Backend",
+   "Python",
+   "ML",
+   "LLM",
+   "DevOps",
+   "Infrastructure",
+   "SaaS"
+  ],
+  "source": "https://www.ycombinator.com/companies/drdroid",
+  "founders": [
+   {
+    "name": "Siddarth Jain",
+    "role": "Founder",
+    "education": [
+     "IIT Delhi"
+    ],
+    "pastCompanies": [
+     "Accel",
+     "Shadowfax"
+    ],
+    "bio": "Co‑Founder & CEO, former Accel investor, Data Scientist and Chief of Staff at Shadowfax, IIT Delhi EE graduate.",
+    "linkedinUrl": "https://www.linkedin.com/in/siddarth-jain227",
+    "twitterUrl": "https://twitter.com/TheBengaluruGuy"
+   },
+   {
+    "name": "Dipesh Mittal",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "Shadowfax",
+     "Labstreet",
+     "Paypal"
+    ],
+    "bio": "Founder and architect, 10 years software engineering across logistics, healthcare, and fintech; science fiction fan.",
+    "linkedinUrl": "https://www.linkedin.com/in/dipesh-mittal/",
+    "twitterUrl": "https://twitter.com/dipmetal"
+   }
+  ],
+  "github": "https://github.com/DrDroidLab"
+ },
+ {
+  "name": "Fieldproxy",
+  "domain": "fieldproxy.ai",
+  "city": "Chennai",
+  "sector": "SaaS",
+  "stage": "Early",
+  "founded": 2020,
+  "teamSize": 15,
+  "yc": "Winter 2022",
+  "hiring": false,
+  "oneLiner": "AI-native field service software built around how you work",
+  "why": "YC Winter 2022, 15 people. AI agents automate calls, texts, and document analysis, streamlining field service workflows.",
+  "tags": [
+   "Backend",
+   "Frontend",
+   "LLM",
+   "SaaS",
+   "APIs"
+  ],
+  "source": "https://www.ycombinator.com/companies/fieldproxy",
+  "founders": [
+   {
+    "name": "Swaroop Vijayakumar",
+    "role": "Founder",
+    "education": [
+     "IIM Kozhikode"
+    ],
+    "pastCompanies": [],
+    "bio": "Serial entrepreneur focused on customer solutions; IIM Kozhikode alumnus.",
+    "linkedinUrl": "https://www.linkedin.com/in/swaroopcmc/",
+    "twitterUrl": "https://twitter.com/swaroop_vij"
+   },
+   {
+    "name": "Balakrishna Balasubramanian",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "Tech co‑founder experienced in software development, passionate about new products and ideas.",
+    "linkedinUrl": "https://www.linkedin.com/in/balakrishna-b-a624a8106"
+   }
+  ],
+  "github": "https://github.com/Fieldproxy"
+ },
+ {
+  "name": "Floworks",
+  "domain": "floworks.ai",
+  "city": "Bengaluru",
+  "sector": "AI",
+  "stage": "Early",
+  "founded": 2022,
+  "teamSize": 20,
+  "yc": "Winter 2023",
+  "hiring": false,
+  "oneLiner": "Hire the best AI Sales employees | AI SDR | AI RevOps | AI EA",
+  "why": "YC Winter 2023, 20 people. Automating full outbound SDR tasks lets businesses scale sales outreach without human effort, dramatically increasing efficiency.",
+  "tags": [
+   "Backend",
+   "Python",
+   "ML",
+   "LLM",
+   "SaaS",
+   "Sales",
+   "Product"
+  ],
+  "source": "https://www.ycombinator.com/companies/floworks",
+  "founders": [
+   {
+    "name": "Sarthak Shrivastava",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "2X entrepreneur experienced in e‑commerce, logistics, and fintech across India, Singapore, and Philippines; built and scaled unicorn startup verticals generating $30M revenue.",
+    "linkedinUrl": "https://www.linkedin.com/in/sarthak-shrivastava/",
+    "twitterUrl": "https://twitter.com/sarthaks92"
+   },
+   {
+    "name": "Sudipta Biswas",
+    "role": "Founder",
+    "education": [
+     "IIT Kharagpur"
+    ],
+    "pastCompanies": [
+     "Goldman Sachs",
+     "Engphile Labs",
+     "Cleartax"
+    ],
+    "bio": "IIT Kharagpur graduate; former Goldman Sachs Quant Strat; built AI referee, holds patent, and created tax filing products at Cleartax.",
+    "linkedinUrl": "https://www.linkedin.com/in/sudipta-biswas/"
+   }
+  ]
+ },
+ {
+  "name": "GoSats",
+  "domain": "gosats.io",
+  "city": "Bengaluru",
+  "sector": "Fintech",
+  "stage": "Early",
+  "founded": 2021,
+  "teamSize": 26,
+  "yc": "Winter 2022",
+  "hiring": true,
+  "oneLiner": "GoSats helps you earn free bitcoin when you shop in India.",
+  "why": "YC Winter 2022, 26 people, hiring now. Building a bitcoin rewards app taps into growing crypto adoption and consumer cashback demand in India.",
+  "tags": [
+   "Backend",
+   "Android",
+   "iOS",
+   "Payments"
+  ],
+  "source": "https://www.ycombinator.com/companies/gosats",
+  "founders": [
+   {
+    "name": "Mohammed Roshan",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "",
+    "linkedinUrl": "https://www.linkedin.com/in/mohammed-roshan-25391a43/",
+    "twitterUrl": "https://twitter.com/roshanaslam21"
+   },
+   {
+    "name": "Roshni Aslam",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "",
+    "linkedinUrl": "https://www.linkedin.com/in/roshni-aslam-b46a88130/",
+    "twitterUrl": "https://twitter.com/withRoshniAslam"
+   }
+  ]
+ },
+ {
+  "name": "Gullak Money",
+  "domain": "gullak.money",
+  "city": "Bengaluru",
+  "sector": "Fintech",
+  "stage": "Early",
+  "founded": 2022,
+  "teamSize": 15,
+  "yc": "Summer 2022",
+  "hiring": false,
+  "oneLiner": "Gullak automates savings & invests these in gold",
+  "why": "YC Summer 2022, 15 people. India's massive manual savers earn below inflation, making automated gold savings a high‑impact wealth solution.",
+  "tags": [
+   "Backend",
+   "Payments",
+   "Growth",
+   "Product",
+   "Data"
+  ],
+  "source": "https://www.ycombinator.com/companies/gullak-money",
+  "founders": [
+   {
+    "name": "Naimisha Rao",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "Twin Health"
+    ],
+    "bio": "Co‑founder leading growth & marketing; previously head of growth marketing at Twin Health, driving 80% of revenue.",
+    "linkedinUrl": "https://www.linkedin.com/in/naimisha-rao/"
+   },
+   {
+    "name": "Dilip Jain",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "",
+    "linkedinUrl": "https://www.linkedin.com/in/dilipjain09"
+   },
+   {
+    "name": "Manthan Shah",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "",
+    "linkedinUrl": "https://www.linkedin.com/in/manthan-shah-12b38a45/",
+    "twitterUrl": "https://twitter.com/manthan197"
+   }
+  ]
+ },
+ {
+  "name": "InferEdge",
+  "domain": "inferedge.com",
+  "city": "Bengaluru",
+  "sector": "Fintech",
+  "stage": "Early",
+  "founded": 2021,
+  "teamSize": 20,
+  "yc": "Winter 2022",
+  "hiring": true,
+  "oneLiner": "AI solutions for investment firms under a forward deployed model",
+  "why": "YC Winter 2022, 20 people, hiring now. Building agentic AI for buy‑side firms tackles complex research, risk and portfolio analysis with traceable outcomes.",
+  "tags": [
+   "Fintech",
+   "Data",
+   "Backend",
+   "ML"
+  ],
+  "source": "https://www.ycombinator.com/companies/inferedge",
+  "founders": [
+   {
+    "name": "Aditya Mehta",
+    "role": "Co-founder & CEO",
+    "education": [
+     "IIT Bombay"
+    ],
+    "pastCompanies": [
+     "Goldman Sachs",
+     "Paysense"
+    ],
+    "bio": "Quant at Goldman Sachs, core team at Paysense, silver medalist from IIT Bombay.",
+    "linkedinUrl": "https://www.linkedin.com/in/adityamehta1990/",
+    "twitterUrl": "https://twitter.com/adityamehta1990"
+   },
+   {
+    "name": "Amal Dani",
+    "role": "Founder",
+    "education": [
+     "IIT Bombay"
+    ],
+    "pastCompanies": [
+     "Goldman Sachs",
+     "Harmoney"
+    ],
+    "bio": "Built portfolio tools at Goldman Sachs, data‑driven trading at hedge fund, computer science grad from IIT Bombay.",
+    "linkedinUrl": "https://www.linkedin.com/in/amal-dani-cfa-845555107/"
+   },
+   {
+    "name": "Omkar Ghaisas",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "Harmoney"
+    ],
+    "bio": "Eight years in corporate finance and wealth management, leads business development at Harmoney.",
+    "linkedinUrl": "https://www.linkedin.com/in/omkar-ghaisas/"
+   }
+  ],
+  "github": "https://github.com/inferedge-ai"
+ },
+ {
+  "name": "Kaagaz",
+  "domain": "kaagaz.app",
+  "city": "Gurugram",
+  "sector": "SaaS",
+  "stage": "Early",
+  "founded": 2019,
+  "teamSize": 11,
+  "yc": "Winter 2022",
+  "hiring": false,
+  "oneLiner": "'Office' Suite for Mobile-first Businesses in India",
+  "why": "YC Winter 2022, 11 people. Enabling mobile‑first Indian businesses to manage documents without desktops taps a massive, underserved market.",
+  "tags": [
+   "Backend",
+   "Frontend",
+   "Android",
+   "iOS",
+   "SaaS",
+   "Product",
+   "Growth"
+  ],
+  "source": "https://www.ycombinator.com/companies/kaagaz",
+  "founders": [
+   {
+    "name": "Snehanshu Gandhi",
+    "role": "Founder",
+    "education": [
+     "IIT Bombay",
+     "ISB Hyderabad"
+    ],
+    "pastCompanies": [],
+    "bio": "3X entrepreneur, engineer, MBA, builds products for Bharat.",
+    "linkedinUrl": "https://www.linkedin.com/in/snehanshugandhi/",
+    "twitterUrl": "https://twitter.com/gandhisnehanshu"
+   },
+   {
+    "name": "Tamanjit Bindra",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "Tech co‑founder, Java thinker, backend developer learning sales.",
+    "linkedinUrl": "https://in.linkedin.com/in/tamanjit",
+    "twitterUrl": "https://twitter.com/tamanjitbindra"
+   },
+   {
+    "name": "Gaurav Shrishrimal",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "2nd‑time founder handling growth and marketing at Kaagaz.",
+    "linkedinUrl": "https://www.linkedin.com/in/gauravshrishrimal/",
+    "twitterUrl": "https://twitter.com/1992gaurav"
+   }
+  ]
+ },
+ {
+  "name": "Kailash Labs",
+  "domain": "kailashlabs.com",
+  "city": "Bengaluru",
+  "sector": "AI",
+  "stage": "Early",
+  "founded": 2026,
+  "teamSize": 2,
+  "yc": "Fall 2026",
+  "hiring": false,
+  "oneLiner": "A factory for small and specialized video reasoning models",
+  "why": "YC Fall 2026, 2 people. Unlocking massive video data with specialized, fast, on‑prem VLMs solves a costly, generic-model limitation for industry.",
+  "tags": [
+   "Python",
+   "ML",
+   "Computer Vision",
+   "Backend",
+   "Data",
+   "Infrastructure"
+  ],
+  "source": "https://www.ycombinator.com/companies/kailash-labs",
+  "founders": [
+   {
+    "name": "Shubham Sharma",
+    "role": "Co-founder & CEO",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "",
+    "linkedinUrl": "https://www.linkedin.com/in/shubh-am-sharma/",
+    "twitterUrl": "https://x.com/happyypablo?s=11"
+   }
+  ]
+ },
+ {
+  "name": "Lab0",
+  "domain": "lab0.ai",
+  "city": "Bengaluru",
+  "sector": "AI",
+  "stage": "Early",
+  "founded": 2026,
+  "teamSize": 10,
+  "yc": "Spring 2026",
+  "hiring": true,
+  "oneLiner": "Agent harness for ERP implementations",
+  "why": "YC Spring 2026, 10 people, hiring now. ERP implementations require months of manual integration, offering a high-impact automation challenge.",
+  "tags": [
+   "Backend",
+   "Python",
+   "LLM",
+   "SaaS",
+   "APIs"
+  ],
+  "source": "https://www.ycombinator.com/companies/lab0",
+  "founders": [
+   {
+    "name": "Onkar Borade",
+    "role": "Co-founder & CEO",
+    "education": [
+     "IIT Bombay"
+    ],
+    "pastCompanies": [],
+    "bio": "Lab0 founder, IIT Bombay CSE, rebuilding services industry via productized approach.",
+    "linkedinUrl": "https://www.linkedin.com/in/onkar-borade/",
+    "twitterUrl": "https://x.com/onkar_borade_10"
+   },
+   {
+    "name": "Lakshya Gupta",
+    "role": "Co-founder & CTO",
+    "education": [
+     "IIT Bombay"
+    ],
+    "pastCompanies": [
+     "Emergent"
+    ],
+    "bio": "Co-founder & CTO building agent harness for ERP; ex-founding engineer at Emergent, hiring MTS and FDEs.",
+    "linkedinUrl": "https://www.linkedin.com/in/lakshya-gupta-0030771ba/",
+    "twitterUrl": "https://x.com/tokenaware"
+   },
+   {
+    "name": "Sujay Srivastava",
+    "role": "Founder",
+    "education": [
+     "IIT Madras"
+    ],
+    "pastCompanies": [],
+    "bio": "Founder focusing on 0-day enterprise implementation; IIT Madras quantum computing graduate.",
+    "linkedinUrl": "https://www.linkedin.com/in/sujaysriv/",
+    "twitterUrl": "https://x.com/SujaySriv"
+   }
+  ],
+  "github": "https://github.com/lab0-ai"
+ },
+ {
+  "name": "Material Depot",
+  "domain": "materialdepot.com",
+  "city": "Bengaluru",
+  "sector": "Real Estate",
+  "stage": "Early",
+  "founded": 2021,
+  "teamSize": 50,
+  "yc": "Winter 2022",
+  "hiring": true,
+  "oneLiner": "India's Fastest Growing Home Decor destination for Floor & Wall Decor",
+  "why": "YC Winter 2022, 50 people, hiring now. Reinventing home interiors by cutting supply chain middlemen, enabling faster, affordable design delivery for Indian homeowners.",
+  "tags": [
+   "Backend",
+   "Frontend",
+   "APIs",
+   "Operations"
+  ],
+  "source": "https://www.ycombinator.com/companies/material-depot",
+  "founders": [
+   {
+    "name": "Manish Reddy",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "Boston Consulting Group"
+    ],
+    "bio": "Former BCG consultant focusing on infrastructure and technology clients; previously involved in family electrical contracting business.",
+    "linkedinUrl": "https://in.linkedin.com/in/manishguduru",
+    "twitterUrl": "https://twitter.com/manish_gmr"
+   },
+   {
+    "name": "Sarthak Agrawal",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "",
+    "linkedinUrl": "https://www.linkedin.com/in/sarthak-a/",
+    "twitterUrl": "https://twitter.com/Sarthakagwl"
+   }
+  ]
+ },
+ {
+  "name": "MySivi",
+  "domain": "mysivi.ai",
+  "city": "Bengaluru",
+  "sector": "Edtech",
+  "stage": "Early",
+  "founded": 2022,
+  "teamSize": 10,
+  "yc": "Winter 2022",
+  "hiring": false,
+  "oneLiner": "MySivi - AI English Speaking Practice App",
+  "why": "YC Winter 2022, 10 people. Combining AI tutors with human interaction makes English speaking practice fast and engaging.",
+  "tags": [
+   "Backend",
+   "Frontend",
+   "React",
+   "Python",
+   "ML",
+   "LLM",
+   "Data"
+  ],
+  "source": "https://www.ycombinator.com/companies/mysivi",
+  "founders": [
+   {
+    "name": "Akshay Sanghai",
+    "role": "Co-founder & CEO",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "Co-founder & CEO leading growth, product, marketing, operations; scaling AI-powered English learning platform with minimal funding.",
+    "linkedinUrl": "https://www.linkedin.com/in/sanghaiakshay/"
+   },
+   {
+    "name": "Shivam Gupta",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "Learning and building things in the journey of one life.",
+    "linkedinUrl": "https://www.linkedin.com/in/shmgupta/",
+    "twitterUrl": "https://x.com/heyshivamgupta"
+   },
+   {
+    "name": "Anoop Jaiswal",
+    "role": "Founder",
+    "education": [
+     "NIT Jamshedpur"
+    ],
+    "pastCompanies": [
+     "Kredily"
+    ],
+    "bio": "2+ years software development in HRMS at Kredily; NIT Jamshedpur graduate.",
+    "linkedinUrl": "https://www.linkedin.com/in/anoop-jaiswal-7a9aa8a0/",
+    "twitterUrl": "https://twitter.com/anoopjais1"
+   }
+  ]
+ },
+ {
+  "name": "National Finance Olympiad",
+  "domain": "nationalfinanceolympiad.com",
+  "city": "Bengaluru",
+  "sector": "Edtech",
+  "stage": "Early",
+  "founded": 2020,
+  "teamSize": 12,
+  "yc": "Winter 2022",
+  "hiring": false,
+  "oneLiner": "The SAT of Financial Education in India.",
+  "why": "YC Winter 2022, 12 people. Financial literacy is crucial for India's youth, and NFO offers structured, AI‑proctored curricula and certifications for schools.",
+  "tags": [
+   "Backend",
+   "Frontend",
+   "Python",
+   "ML",
+   "Data",
+   "SaaS"
+  ],
+  "source": "https://www.ycombinator.com/companies/national-finance-olympiad",
+  "founders": [
+   {
+    "name": "Mitul Mehta",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "CRED",
+     "Rapido"
+    ],
+    "bio": "Enjoys building impactful products; previously at CRED and Rapido; co‑founded a startup in college.",
+    "linkedinUrl": "https://www.linkedin.com/in/mitul-mehta-37969a141"
+   },
+   {
+    "name": "Shiv Bidani",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "Computer Science Engineer passionate about finance; co‑founded a startup with Mitul during college.",
+    "linkedinUrl": "https://www.linkedin.com/in/shivbidani/",
+    "twitterUrl": "https://twitter.com/shivbidani"
+   }
+  ]
+ },
+ {
+  "name": "Paasa",
+  "domain": "paasa.com",
+  "city": "Gurugram",
+  "sector": "Fintech",
+  "stage": "Early",
+  "founded": 2024,
+  "teamSize": 14,
+  "yc": "Summer 2024",
+  "hiring": false,
+  "oneLiner": "Invest in Global Stocks, ETFs, and Strategies from India",
+  "why": "YC Summer 2024, 14 people. Indians face costly, paper‑heavy remittance and currency depreciation, creating demand for simple global investing solutions.",
+  "tags": [
+   "Backend",
+   "Frontend",
+   "iOS",
+   "Android",
+   "Fintech",
+   "Payments",
+   "APIs"
+  ],
+  "source": "https://www.ycombinator.com/companies/paasa",
+  "founders": [
+   {
+    "name": "Nitish Sahni",
+    "role": "Co-founder & CEO",
+    "education": [
+     "UC Berkeley"
+    ],
+    "pastCompanies": [
+     "SoFi"
+    ],
+    "bio": "Builds simple fintech products; former SWE at SoFi; UC Berkeley EECS ’23.",
+    "linkedinUrl": "https://linkedin.com/in/nitishsahni",
+    "twitterUrl": "https://x.com/nitsahn"
+   },
+   {
+    "name": "Sparsh Sharma",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "Chief product officer at Paasa.",
+    "linkedinUrl": "https://www.linkedin.com/in/sparsh-sharma-design/"
+   }
+  ]
+ },
+ {
+  "name": "PrimeVault",
+  "domain": "primevault.com",
+  "city": "Bengaluru",
+  "sector": "Fintech",
+  "stage": "Early",
+  "founded": 2022,
+  "teamSize": 11,
+  "yc": "Summer 2022",
+  "hiring": true,
+  "oneLiner": "Infrastructure powering stablecoin and digital finance",
+  "why": "YC Summer 2022, 11 people, hiring now. Building secure, modular infrastructure for enterprises to issue and manage digital assets at scale is critical for modern finance.",
+  "tags": [
+   "Backend",
+   "Payments",
+   "Infrastructure",
+   "Security",
+   "APIs",
+   "Data"
+  ],
+  "source": "https://www.ycombinator.com/companies/primevault",
+  "founders": [
+   {
+    "name": "Prashant Upadhyay",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "Rippling"
+    ],
+    "bio": "Co‑founder of PrimeVault; former first PM at Rippling building payroll, payments, compliance and risk products.",
+    "linkedinUrl": "https://www.linkedin.com/in/prashant-upadhyay/",
+    "twitterUrl": "https://twitter.com/prashantupd"
+   },
+   {
+    "name": "Vivek Kumar",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "Rippling"
+    ],
+    "bio": "Co‑founder of PrimeVault; former tech lead at Rippling.",
+    "linkedinUrl": "https://www.linkedin.com/in/vivek-kumar-578013119/",
+    "twitterUrl": "https://twitter.com/vivek_kumar_15"
+   }
+  ]
+ },
+ {
+  "name": "RamAIn",
+  "domain": "ramain.ai",
+  "city": "Bengaluru",
+  "sector": "AI",
+  "stage": "Early",
+  "founded": 2025,
+  "teamSize": 7,
+  "yc": "Winter 2026",
+  "hiring": true,
+  "oneLiner": "RamAIn - AI Employees with a computer to perform business tasks just…",
+  "why": "YC Winter 2026, 7 people, hiring now. Building AI agents that autonomously operate computers for enterprise tasks creates scalable, 24/7 productivity.",
+  "tags": [
+   "Backend",
+   "Python",
+   "ML",
+   "LLM",
+   "APIs",
+   "SaaS"
+  ],
+  "source": "https://www.ycombinator.com/companies/ramain",
+  "founders": [
+   {
+    "name": "Shourya Vir Jain",
+    "role": "Co-founder & CEO",
+    "education": [
+     "IIT Delhi"
+    ],
+    "pastCompanies": [
+     "McKinsey & Company"
+    ],
+    "bio": "EE graduate building fast computer-use agents; former McKinsey consultant and top youth chess player.",
+    "linkedinUrl": "https://www.linkedin.com/in/shouryavirjain/",
+    "twitterUrl": "https://x.com/SveeVJ"
+   },
+   {
+    "name": "Vansh Ramani",
+    "role": "Co-founder & CTO",
+    "education": [
+     "IIT Delhi"
+    ],
+    "pastCompanies": [
+     "CMU"
+    ],
+    "bio": "CS graduate, AI researcher at CMU; published scalable ML papers and created world’s fastest vector search algorithm.",
+    "linkedinUrl": "https://www.linkedin.com/in/ramanivansh/",
+    "twitterUrl": "https://x.com/vansh_ramani"
+   }
+  ]
+ },
+ {
+  "name": "Redapto",
+  "domain": "redapto.com",
+  "city": "Bengaluru",
+  "sector": "AI",
+  "stage": "Early",
+  "founded": 2025,
+  "teamSize": 7,
+  "yc": "Fall 2025",
+  "hiring": false,
+  "oneLiner": "Intelligence that moves the world",
+  "why": "YC Fall 2025, 7 people. They automate complex, mission‑critical operations with real‑time AI agents, bridging understanding and execution.",
+  "tags": [
+   "Backend",
+   "ML",
+   "LLM",
+   "APIs",
+   "DevOps"
+  ],
+  "source": "https://www.ycombinator.com/companies/redapto",
+  "founders": [
+   {
+    "name": "Anirudh Pupneja",
+    "role": "Co-founder & CTO",
+    "education": [],
+    "pastCompanies": [
+     "Coinbase"
+    ],
+    "bio": "CEO @ Redapto (YC F25); previously built Generative AI platform at Coinbase.",
+    "linkedinUrl": "https://www.linkedin.com/in/anirudh-pupneja/",
+    "twitterUrl": "https://x.com/AnirudhPupneja"
+   }
+  ]
+ },
+ {
+  "name": "Rowboat Labs",
+  "domain": "rowboatlabs.com",
+  "city": "Bengaluru",
+  "sector": "AI",
+  "stage": "Early",
+  "founded": 2024,
+  "teamSize": 3,
+  "yc": "Summer 2024",
+  "hiring": false,
+  "oneLiner": "Open-source AI coworker with memory ",
+  "why": "YC Summer 2024, 3 people. The AI coworker builds a local knowledge graph to automate email, meetings, and project tasks on users' computers.",
+  "tags": [
+   "LLM",
+   "Backend",
+   "Frontend",
+   "APIs",
+   "Product",
+   "Growth"
+  ],
+  "source": "https://www.ycombinator.com/companies/rowboat-labs",
+  "founders": [
+   {
+    "name": "Arjun Maheswaran",
+    "role": "Co-founder & CEO",
+    "education": [],
+    "pastCompanies": [
+     "Agara AI",
+     "Coinbase",
+     "Twitter"
+    ],
+    "bio": "Building Rowboat. Previously co‑founded Agara AI (acquired by Coinbase). Ex‑Twitter.",
+    "linkedinUrl": "https://www.linkedin.com/in/arjunmaheswaran",
+    "twitterUrl": "https://twitter.com/segmenta"
+   },
+   {
+    "name": "Ramnique Singh",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "Co‑founder at RowBoat Labs. Helping companies supercharge CX using LLMs.",
+    "linkedinUrl": "https://www.linkedin.com/in/ramnique"
+   }
+  ],
+  "github": "https://github.com/rowboatlabs"
+ },
+ {
+  "name": "SALT",
+  "domain": "salt.pe",
+  "city": "Bengaluru",
+  "sector": "Fintech",
+  "stage": "Early",
+  "founded": 2020,
+  "teamSize": 14,
+  "yc": "Winter 2022",
+  "hiring": false,
+  "oneLiner": "B2B Cross-Border Payment & Compliance Platform",
+  "why": "YC Winter 2022, 14 people. Enabling seamless cross‑border payments and compliance simplifies global business banking for enterprises.",
+  "tags": [
+   "Backend",
+   "Payments",
+   "APIs",
+   "SaaS"
+  ],
+  "source": "https://www.ycombinator.com/companies/salt",
+  "founders": [
+   {
+    "name": "Ankit Parasher",
+    "role": "Founder",
+    "education": [
+     "IIT Kharagpur"
+    ],
+    "pastCompanies": [
+     "LetsTransport"
+    ],
+    "bio": "IIT Kharagpur graduate, co‑founder of LetsTransport, Forbes Asia & India 30 Under 30 honoree.",
+    "linkedinUrl": "https://www.linkedin.com/in/ankitparasher",
+    "twitterUrl": "https://twitter.com/AnkitParasher"
+   },
+   {
+    "name": "Udita Pal",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "Fintech product leader, YC W22 alum, Forbes 30 Under 30, raised $2M+, drove 20% MoM growth and 98% retention.",
+    "linkedinUrl": "https://www.linkedin.com/in/uditapal/",
+    "twitterUrl": "https://twitter.com/i_Udita"
+   }
+  ]
+ },
+ {
+  "name": "ShortLoop",
+  "domain": "shortloop.dev",
+  "city": "Bengaluru",
+  "sector": "AI",
+  "stage": "Early",
+  "founded": 2023,
+  "teamSize": 8,
+  "yc": "Winter 2023",
+  "hiring": true,
+  "oneLiner": "Phone AI that Captures Every Dealership Revenue Opportunity",
+  "why": "YC Winter 2023, 8 people, hiring now. Dealerships lose revenue due to unanswered calls and campaign gaps, and AI agents can capture those missed opportunities.",
+  "tags": [
+   "Backend",
+   "Python",
+   "LLM",
+   "Data",
+   "APIs"
+  ],
+  "source": "https://www.ycombinator.com/companies/shortloop",
+  "founders": [
+   {
+    "name": "Vishnu Vinjam",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "CEO at ShortLoop, building AI solutions for automotive dealerships.",
+    "linkedinUrl": "https://www.linkedin.com/in/vishnuvinjam/",
+    "twitterUrl": "https://twitter.com/vishnuvinjam"
+   },
+   {
+    "name": "Sumit Mulchandani",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "Co-founder/CTO building automated call tech; previously built tech for multiple startups, including a health tech unicorn.",
+    "linkedinUrl": "https://www.linkedin.com/in/sumit-mulchandani/",
+    "twitterUrl": "https://twitter.com/Sumitb_mdi"
+   },
+   {
+    "name": "Deepak Thakur",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "Co-founder focusing on AI applications for dealership revenue optimization.",
+    "linkedinUrl": "https://www.linkedin.com/in/thakur-deepak"
+   }
+  ]
+ },
+ {
+  "name": "Slidely AI",
+  "domain": "slidely.ai",
+  "city": "Bengaluru",
+  "sector": "AI",
+  "stage": "Early",
+  "founded": 2024,
+  "teamSize": 5,
+  "yc": "Summer 2022",
+  "hiring": false,
+  "oneLiner": "AI for professional PowerPoint presentations, available in PowerPoint",
+  "why": "YC Summer 2022, 5 people. Enabling AI-driven slide creation directly inside PowerPoint while preserving company branding is a unique productivity challenge.",
+  "tags": [
+   "Backend",
+   "Python",
+   "ML",
+   "LLM",
+   "SaaS",
+   "APIs",
+   "Design"
+  ],
+  "source": "https://www.ycombinator.com/companies/slidely-ai",
+  "founders": [
+   {
+    "name": "Apoorve Singhal",
+    "role": "Founder",
+    "education": [
+     "IIT Kharagpur"
+    ],
+    "pastCompanies": [],
+    "bio": "Co‑founder/CEO; built self‑driving car code; AI research with Stanford, Adobe, Brown; created products used by 10k users at IIT Kharagpur.",
+    "linkedinUrl": "https://www.linkedin.com/in/sapoorve",
+    "twitterUrl": "https://x.com/sapoorve"
+   },
+   {
+    "name": "Nikhil Shah",
+    "role": "Founder",
+    "education": [
+     "University of Oregon"
+    ],
+    "pastCompanies": [
+     "Amazon Science"
+    ],
+    "bio": "Co‑founder/CTO; ML and computer vision background; research at University of Oregon, CERN, Amazon Science; published papers cited 100+.",
+    "linkedinUrl": "https://linkedin.com/in/iamshnik",
+    "twitterUrl": "https://twitter.com/iamshnik"
+   }
+  ],
+  "github": "https://github.com/Slidely-AI"
+ },
+ {
+  "name": "SpadeWorks",
+  "domain": "spadeworks.co",
+  "city": "Hyderabad",
+  "sector": "AI",
+  "stage": "Early",
+  "founded": 2022,
+  "teamSize": 13,
+  "yc": "Winter 2022",
+  "hiring": false,
+  "oneLiner": "AI agents that turn every call into revenue for trade businesses",
+  "why": "YC Winter 2022, 13 people. AI agents automate every call for trade contractors, eliminating missed leads and driving consistent revenue growth.",
+  "tags": [
+   "Backend",
+   "ML",
+   "LLM",
+   "SaaS",
+   "APIs",
+   "Product"
+  ],
+  "source": "https://www.ycombinator.com/companies/spadeworks",
+  "founders": [
+   {
+    "name": "Vamsee Koneru",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "2x Edtech entrepreneur who bootstrapped and exited a $4M YoY company; deep B2B Edtech knowledge; experience in India, MENA, UK.",
+    "linkedinUrl": "https://www.linkedin.com/in/vamsee-koneru",
+    "twitterUrl": "https://twitter.com/Vamsee7566"
+   }
+  ]
+ },
+ {
+  "name": "SuperKalam",
+  "domain": "superkalam.com",
+  "city": "Bengaluru",
+  "sector": "Edtech",
+  "stage": "Early",
+  "founded": 2023,
+  "teamSize": 20,
+  "yc": "Winter 2023",
+  "hiring": true,
+  "oneLiner": "AI-Powered Super Mentor for Test Prep",
+  "why": "YC Winter 2023, 20 people, hiring now. Scaling AI‑driven personalized learning lets every student get individual attention at massive scale.",
+  "tags": [
+   "Backend",
+   "Frontend",
+   "Python",
+   "ML",
+   "LLM",
+   "Data",
+   "SaaS"
+  ],
+  "source": "https://www.ycombinator.com/companies/superkalam",
+  "founders": [
+   {
+    "name": "Vimal Singh Rathore",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "Coursavy",
+     "Unacademy"
+    ],
+    "bio": "Founder & CEO of SuperKalam; previously bootstrapped Coursavy to multi‑million exit and growth leader at Unacademy.",
+    "linkedinUrl": "https://www.linkedin.com/in/vimalsinghrathore",
+    "twitterUrl": "https://twitter.com/vimal8rathore"
+   },
+   {
+    "name": "Aseem Gupta",
+    "role": "Co-founder & CTO",
+    "education": [],
+    "pastCompanies": [
+     "Razorpay"
+    ],
+    "bio": "Founder & CTO of SuperKalam; previously on early engineering team at Razorpay, built consumer products with $3B+ transaction volume.",
+    "linkedinUrl": "https://www.linkedin.com/in/-aseemgupta/",
+    "twitterUrl": "https://twitter.com/aseemgupta_"
+   }
+  ]
+ },
+ {
+  "name": "SureBright",
+  "domain": "surebright.com",
+  "city": "Delhi NCR",
+  "sector": "E-commerce",
+  "stage": "Early",
+  "founded": 2022,
+  "teamSize": 35,
+  "yc": "Summer 2024",
+  "hiring": true,
+  "oneLiner": "Apple Care-like warranty program for every retailer ",
+  "why": "YC Summer 2024, 35 people, hiring now. Scaling personalized warranty pricing for retail products unlocks new revenue and loyalty opportunities.",
+  "tags": [
+   "Backend",
+   "APIs",
+   "SaaS",
+   "Data"
+  ],
+  "source": "https://www.ycombinator.com/companies/surebright",
+  "founders": [
+   {
+    "name": "Manish Chauhan",
+    "role": "Co-founder & CEO",
+    "education": [
+     "INSEAD",
+     "University of Waterloo"
+    ],
+    "pastCompanies": [
+     "Amazon",
+     "Applyboard"
+    ],
+    "bio": "CEO, MBA INSEAD, MMath CS Waterloo; built $100M ARR products at Amazon and Applyboard handling billions of requests.",
+    "linkedinUrl": "https://www.linkedin.com/in/manishchauhan01/"
+   },
+   {
+    "name": "Sanket Munjal",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "PolicyBazaar",
+     "Philips",
+     "Samsung"
+    ],
+    "bio": "CTO, former engineering lead at PolicyBazaar; ex‑Philips and Samsung, serial entrepreneur.",
+    "linkedinUrl": "https://www.linkedin.com/in/sanketmunjal/"
+   }
+  ]
+ },
+ {
+  "name": "Waybill",
+  "domain": "waybill.to",
+  "city": "Bengaluru",
+  "sector": "B2B / Manufacturing",
+  "stage": "Early",
+  "founded": 2026,
+  "teamSize": 3,
+  "yc": "Summer 2026",
+  "hiring": false,
+  "oneLiner": "Agentic procurement & inventory for deep tech teams.",
+  "why": "YC Summer 2026, 3 people. Hardware teams waste weeks on manual procurement, creating costly inefficiencies in deep‑tech supply chains.",
+  "tags": [
+   "Backend",
+   "Python",
+   "APIs",
+   "SaaS",
+   "Data",
+   "Payments",
+   "Operations"
+  ],
+  "source": "https://www.ycombinator.com/companies/waybill",
+  "founders": [
+   {
+    "name": "Rishi Laddha",
+    "role": "Co-founder & CEO",
+    "education": [
+     "Plaksha University"
+    ],
+    "pastCompanies": [
+     "LAT Aerospace",
+     "INDmoney"
+    ],
+    "bio": "Founder of Waybill; ex-operations, supply chain, gov relations at LAT Aerospace; built AI trade assistants at INDmoney; BTech CS & AI, Plaksha University.",
+    "linkedinUrl": "https://www.linkedin.com/in/rishiladdha"
+   },
+   {
+    "name": "Tushar Goyal",
+    "role": "Co-founder & CTO",
+    "education": [
+     "Plaksha University"
+    ],
+    "pastCompanies": [
+     "WareIQ"
+    ],
+    "bio": "Founder of Waybill; previously built AI software at WareIQ; Computer Science graduate, Plaksha University.",
+    "linkedinUrl": "https://www.linkedin.com/in/thetushargoyal/",
+    "twitterUrl": "https://x.com/thetushargoyal"
+   }
+  ]
+ },
+ {
+  "name": "xPay",
+  "domain": "xpaycheckout.com",
+  "city": "Bengaluru",
+  "sector": "Fintech",
+  "stage": "Early",
+  "founded": 2024,
+  "teamSize": 3,
+  "yc": "Winter 2024",
+  "hiring": true,
+  "oneLiner": "International Billing Ops, Sales Tax and Payments for SaaS businesses",
+  "why": "YC Winter 2024, 3 people, hiring now. International billing, tax and payment compliance for SaaS is complex, making a unified solution highly valuable.",
+  "tags": [
+   "Backend",
+   "Payments",
+   "SaaS",
+   "APIs",
+   "Fintech"
+  ],
+  "source": "https://www.ycombinator.com/companies/xpay",
+  "founders": [
+   {
+    "name": "Aniket Gupta",
+    "role": "Co-founder & CEO",
+    "education": [],
+    "pastCompanies": [
+     "DisruptX Labs",
+     "ingig"
+    ],
+    "bio": "Founded xPay; previously started DisruptX Labs and ingig, with three years of startup experience.",
+    "linkedinUrl": "https://linkedin.com/in/theaniketg",
+    "twitterUrl": "https://twitter.com/theaniketg"
+   },
+   {
+    "name": "Rakshit Bansal",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "Observe.AI",
+     "Flipkart"
+    ],
+    "bio": "Co‑founder of xPay; 7 years building products, previously led tech teams at Observe.AI and Flipkart.",
+    "linkedinUrl": "https://linkedin.com/in/rakshitbansal"
+   }
+  ]
+ },
+ {
+  "name": "Yenmo",
+  "domain": "yenmo.in",
+  "city": "Bengaluru",
+  "sector": "Fintech",
+  "stage": "Early",
+  "teamSize": 5,
+  "yc": "Winter 2024",
+  "hiring": false,
+  "oneLiner": "Loans against mutual funds and shares from 9.89% p.a",
+  "why": "YC Winter 2024, 5 people. India's investors overpay on personal loans; offering lower‑rate secured loans against investments solves a high‑interest pain point.",
+  "tags": [
+   "Backend",
+   "Python",
+   "Payments",
+   "APIs",
+   "Data",
+   "Fintech",
+   "Growth"
+  ],
+  "source": "https://www.ycombinator.com/companies/yenmo",
+  "founders": [
+   {
+    "name": "Ashutosh Purohit",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "Navi",
+     "Swiggy"
+    ],
+    "bio": "Led Navi's mutual fund growth to $625M AUM and expanded Swiggy to 500 cities.",
+    "linkedinUrl": "https://linkedin.com/in/ashutoshpurohit97",
+    "twitterUrl": "https://twitter.com/ashutoshpuro97"
+   },
+   {
+    "name": "Aryan Agarwal",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "Browserstack"
+    ],
+    "bio": "Finance‑tech enthusiast; built a capital management firm with $2M AUM after Browserstack experience.",
+    "linkedinUrl": "https://linkedin.com/in/aryanag15",
+    "twitterUrl": "https://twitter.com/AryanAg15"
+   }
+  ]
+ },
+ {
+  "name": "Infinity",
+  "domain": "infinityapp.in",
+  "city": "Bengaluru",
+  "sector": "Fintech",
+  "stage": "Early",
+  "founded": 2023,
+  "teamSize": 15,
+  "yc": "Winter 2024",
+  "hiring": true,
+  "oneLiner": "Business banking for cross-border SMBs & Startups",
+  "why": "YC Winter 2024, 15 people, hiring now. Cross-border SMBs need cheaper payments and cash‑idle yield, a large underserved market in India.",
+  "tags": [
+   "Backend",
+   "Payments",
+   "Fintech",
+   "APIs",
+   "Growth",
+   "Data"
+  ],
+  "source": "https://www.ycombinator.com/companies/infinity",
+  "founders": [
+   {
+    "name": "Sourav Choraria",
+    "role": "Co-founder & CEO",
+    "education": [],
+    "pastCompanies": [
+     "ClinMD",
+     "Paytm Money"
+    ],
+    "bio": "Founder & CEO; previously co‑founded ClinMD and led growth at Paytm Money, launching an FD‑backed credit card.",
+    "linkedinUrl": "https://linkedin.com/in/sourav-choraria-9b389776"
+   },
+   {
+    "name": "Sidharth Choraria",
+    "role": "Co-founder & CTO",
+    "education": [
+     "Birla Institute of Technology",
+     "Indian School of Business"
+    ],
+    "pastCompanies": [
+     "Amazon",
+     "Paytm Travel",
+     "MakeMyTrip"
+    ],
+    "bio": "Former Amazon engineer/PM, built Appstore IAP; also engineered at Paytm Travel and MakeMyTrip handling massive traffic.",
+    "linkedinUrl": "https://www.linkedin.com/in/sidharth-choraria-25411b65/details/experience/",
+    "twitterUrl": "https://twitter.com/sidharth9932"
+   }
+  ]
+ },
+ {
+  "name": "Landeed",
+  "domain": "landeed.com",
+  "city": "Hyderabad",
+  "sector": "Fintech",
+  "stage": "Early",
+  "founded": 2022,
+  "teamSize": 35,
+  "yc": "Summer 2022",
+  "hiring": true,
+  "oneLiner": "Landeed is India’s digital infrastructure for property intelligence,…",
+  "why": "YC Summer 2022, 35 people, hiring now. Transforming fragmented property records into machine-interpretable data enables legal-grade due diligence at scale.",
+  "tags": [
+   "Backend",
+   "Python",
+   "ML",
+   "Data",
+   "APIs",
+   "Fintech"
+  ],
+  "source": "https://www.ycombinator.com/companies/landeed",
+  "founders": [
+   {
+    "name": "Sanjay Mandava",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [
+     "GoLorry",
+     "Knight Vinke"
+    ],
+    "bio": "2x YC founder, ex-proprietary trader and real estate developer, now CEO building India's fastest property title search engine.",
+    "linkedinUrl": "https://www.linkedin.com/pub/sanjay-mandava/24/6aa/206",
+    "twitterUrl": "https://twitter.com/mandava_sanjay"
+   },
+   {
+    "name": "J Richards",
+    "role": "Founder",
+    "education": [],
+    "pastCompanies": [],
+    "bio": "",
+    "linkedinUrl": "https://www.linkedin.com/in/jonathan-richards-26259bb6/"
+   }
+  ]
+ },
+ {
+  "name": "Optifye.ai",
+  "domain": "optifye.ai",
+  "city": "Delhi NCR",
+  "sector": "B2B / Manufacturing",
+  "stage": "Early",
+  "founded": 2024,
+  "teamSize": 12,
+  "yc": "Winter 2025",
+  "hiring": true,
+  "oneLiner": "AI cameras for workforce monitoring ",
+  "why": "YC Winter 2025, 12 people, hiring now. Real-time AI camera monitoring improves factory operator productivity and SOP adherence.",
+  "tags": [
+   "Computer Vision",
+   "ML",
+   "Backend",
+   "Data",
+   "Product"
+  ],
+  "source": "https://www.ycombinator.com/companies/optifye-ai",
+  "founders": [
+   {
+    "name": "Vivaan Baid",
+    "role": "Co-founder & CEO",
+    "education": [
+     "Duke University"
+    ],
+    "pastCompanies": [],
+    "bio": "Studied CS & psychology at Duke; uses computer vision to help supervisors solve shop-floor inefficiencies.",
+    "linkedinUrl": "https://www.linkedin.com/in/vivaan-baid-119415177/"
+   },
+   {
+    "name": "Kushal Mohta",
+    "role": "Founder",
+    "education": [
+     "Duke University"
+    ],
+    "pastCompanies": [],
+    "bio": "Studied Electrical & Computer Engineering and CS at Duke; built system boosting semi‑automated line efficiency 105%.",
+    "linkedinUrl": "https://www.linkedin.com/in/kushal-mohta-6926931b4/"
+   }
+  ]
+ }
+]

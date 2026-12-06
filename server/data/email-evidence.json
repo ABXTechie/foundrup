@@ -1,0 +1,787 @@
+{
+ "generatedAt": "2026-12-06T09:50:25.490Z",
+ "smtp": false,
+ "domains": {
+  "sarvam.ai": {
+   "mx": "smtp.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [],
+   "learnedPattern": null
+  },
+  "algotest.in": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "support@algotest.in"
+   ],
+   "learnedPattern": null
+  },
+  "bolna.ai": {
+   "mx": "smtp.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "hello@bolna.ai"
+   ],
+   "learnedPattern": null
+  },
+  "cardboard.ai": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [],
+   "learnedPattern": null
+  },
+  "clueso.io": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "privacy@clueso.io"
+   ],
+   "learnedPattern": null
+  },
+  "getcone.io": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "hello@getcone.io",
+    "support@getcone.io"
+   ],
+   "learnedPattern": null
+  },
+  "craze.ai": {
+   "mx": null,
+   "provider": null,
+   "acceptsMail": false,
+   "publicInboxes": [],
+   "learnedPattern": null
+  },
+  "drdroid.io": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "support@drdroid.io",
+    "privacy@drdroid.io"
+   ],
+   "learnedPattern": {
+    "pattern": "first",
+    "from": "public commit by a team member",
+    "source": "https://github.com/DrDroidLab/hindsight"
+   }
+  },
+  "fieldproxy.ai": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "privacy@fieldproxy.ai"
+   ],
+   "learnedPattern": null
+  },
+  "floworks.ai": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "business@floworks.ai"
+   ],
+   "learnedPattern": null
+  },
+  "gosats.io": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [],
+   "learnedPattern": null
+  },
+  "gullak.money": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "support@gullak.money"
+   ],
+   "learnedPattern": null
+  },
+  "inferedge.com": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "support@inferedge.com",
+    "sales@inferedge.com",
+    "legal@inferedge.com"
+   ],
+   "learnedPattern": null
+  },
+  "kaagaz.app": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "hello@kaagaz.app"
+   ],
+   "learnedPattern": null
+  },
+  "kailashlabs.com": {
+   "mx": "smtp.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [],
+   "learnedPattern": null
+  },
+  "lab0.ai": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "founders@lab0.ai"
+   ],
+   "learnedPattern": {
+    "pattern": "first",
+    "from": "public commit by a team member",
+    "source": "https://github.com/lab0-ai/xppc-macos"
+   }
+  },
+  "materialdepot.com": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "contact@materialdepot.com"
+   ],
+   "learnedPattern": null
+  },
+  "mysivi.ai": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [],
+   "learnedPattern": null
+  },
+  "nationalfinanceolympiad.com": {
+   "mx": "smtp.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "support@nationalfinanceolympiad.com"
+   ],
+   "learnedPattern": null
+  },
+  "paasa.com": {
+   "mx": "smtp.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "support@paasa.com"
+   ],
+   "learnedPattern": null
+  },
+  "primevault.com": {
+   "mx": "smtp.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [],
+   "learnedPattern": null
+  },
+  "ramain.ai": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "founders@ramain.ai",
+    "security@ramain.ai",
+    "privacy@ramain.ai",
+    "legal@ramain.ai"
+   ],
+   "learnedPattern": null
+  },
+  "redapto.com": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "hello@redapto.com"
+   ],
+   "learnedPattern": null
+  },
+  "rowboatlabs.com": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [],
+   "learnedPattern": {
+    "pattern": "first",
+    "from": "public commit by a team member",
+    "source": "https://github.com/rowboatlabs/apps-registry"
+   }
+  },
+  "salt.pe": {
+   "mx": "smtp.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "contact@salt.pe",
+    "careers@salt.pe",
+    "support@salt.pe"
+   ],
+   "learnedPattern": null
+  },
+  "shortloop.dev": {
+   "mx": "smtp.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "founders@shortloop.dev"
+   ],
+   "learnedPattern": null
+  },
+  "slidely.ai": {
+   "mx": "slidely-ai.mail.protection.outlook.com",
+   "provider": "Microsoft 365",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "support@slidely.ai",
+    "privacy@slidely.ai",
+    "legal@slidely.ai"
+   ],
+   "learnedPattern": {
+    "pattern": "first",
+    "from": "public commit by a team member",
+    "source": "https://github.com/Slidely-AI/slidely-claude-plugin"
+   }
+  },
+  "spadeworks.co": {
+   "mx": null,
+   "provider": null,
+   "acceptsMail": false,
+   "publicInboxes": [],
+   "learnedPattern": null
+  },
+  "superkalam.com": {
+   "mx": "smtp.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "hello@superkalam.com"
+   ],
+   "learnedPattern": null
+  },
+  "surebright.com": {
+   "mx": "surebright-com.mail.protection.outlook.com",
+   "provider": "Microsoft 365",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "info@surebright.com"
+   ],
+   "learnedPattern": null
+  },
+  "waybill.to": {
+   "mx": "smtp.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "hello@waybill.to"
+   ],
+   "learnedPattern": null
+  },
+  "xpaycheckout.com": {
+   "mx": "SMTP.GOOGLE.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "hello@xpaycheckout.com"
+   ],
+   "learnedPattern": null
+  },
+  "yenmo.in": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "support@yenmo.in"
+   ],
+   "learnedPattern": null
+  },
+  "infinityapp.in": {
+   "mx": "smtp.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [
+    "support@infinityapp.in"
+   ],
+   "learnedPattern": null
+  },
+  "landeed.com": {
+   "mx": "aspmx.l.google.com",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [],
+   "learnedPattern": null
+  },
+  "optifye.ai": {
+   "mx": "SMTP.GOOGLE.COM",
+   "provider": "Google Workspace",
+   "acceptsMail": true,
+   "publicInboxes": [],
+   "learnedPattern": null
+  }
+ },
+ "founders": {
+  "vivek-raghavan-sarvam-ai": {
+   "email": "vivek@sarvam.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "pratyush-kumar-sarvam-ai": {
+   "email": "pratyush@sarvam.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "raghav-malik-algotest": {
+   "email": "raghav@algotest.in",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "maitreya-wagh-bolna-ai": {
+   "email": "maitreya@bolna.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "prateek-sachan-bolna-ai": {
+   "email": "prateek@bolna.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "saksham-aggarwal-cardboard": {
+   "email": "saksham@cardboard.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "ishan-sharma-cardboard": {
+   "email": "ishan@cardboard.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "akash-anand-clueso": {
+   "email": "akash@clueso.io",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "neel-balar-clueso": {
+   "email": "neel@clueso.io",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "prajwal-prakash-clueso": {
+   "email": "prajwal@clueso.io",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "jahangir-mohammed-cone": {
+   "email": "jahangir@getcone.io",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "bharath-kumar-reddy-cone": {
+   "email": "bharath@getcone.io",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "kabir-nagral-craze": {
+   "email": null,
+   "confidence": "none",
+   "method": "No MX: domain does not receive mail",
+   "source": null
+  },
+  "deepit-patil-craze": {
+   "email": null,
+   "confidence": "none",
+   "method": "No MX: domain does not receive mail",
+   "source": null
+  },
+  "siddarth-jain-drdroid": {
+   "email": "siddarth@drdroid.io",
+   "confidence": "high",
+   "method": "Found in the founder's own public git commits",
+   "source": "https://github.com/DrDroidLab/prototraffic/commit/efa8eb697700443c3d1b96ca48eae1caca78c105"
+  },
+  "dipesh-mittal-drdroid": {
+   "email": "dipesh@drdroid.io",
+   "confidence": "high",
+   "method": "Found in the founder's own public git commits",
+   "source": "https://github.com/sidPhoenix17/math-quiz-generator/commit/bcb0fbc032537fd4c2b65ace89943b7a2a2e442e"
+  },
+  "swaroop-vijayakumar-fieldproxy": {
+   "email": "swaroop@fieldproxy.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "balakrishna-balasubramanian-fieldproxy": {
+   "email": "balakrishna@fieldproxy.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "sarthak-shrivastava-floworks": {
+   "email": "sarthak@floworks.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "sudipta-biswas-floworks": {
+   "email": "sudipta@floworks.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "mohammed-roshan-gosats": {
+   "email": "mohammed@gosats.io",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "roshni-aslam-gosats": {
+   "email": "roshni@gosats.io",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "naimisha-rao-gullak-money": {
+   "email": "naimisha@gullak.money",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "dilip-jain-gullak-money": {
+   "email": "dilip@gullak.money",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "manthan-shah-gullak-money": {
+   "email": "manthan@gullak.money",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "aditya-mehta-inferedge": {
+   "email": "aditya@inferedge.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "amal-dani-inferedge": {
+   "email": "amal@inferedge.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "omkar-ghaisas-inferedge": {
+   "email": "omkar@inferedge.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "snehanshu-gandhi-kaagaz": {
+   "email": "snehanshu@kaagaz.app",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "tamanjit-bindra-kaagaz": {
+   "email": "tamanjit@kaagaz.app",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "gaurav-shrishrimal-kaagaz": {
+   "email": "gaurav@kaagaz.app",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "shubham-sharma-kailash-labs": {
+   "email": "shubham@kailashlabs.com",
+   "confidence": "high",
+   "method": "Listed on the company website",
+   "source": "https://kailashlabs.com/"
+  },
+  "onkar-borade-lab0": {
+   "email": "onkar@lab0.ai",
+   "confidence": "medium",
+   "method": "Company pattern (first@) learned from a public commit by a team member",
+   "source": "https://github.com/lab0-ai/xppc-macos"
+  },
+  "lakshya-gupta-lab0": {
+   "email": "lakshya@lab0.ai",
+   "confidence": "medium",
+   "method": "Company pattern (first@) learned from a public commit by a team member",
+   "source": "https://github.com/lab0-ai/xppc-macos"
+  },
+  "sujay-srivastava-lab0": {
+   "email": "sujay@lab0.ai",
+   "confidence": "medium",
+   "method": "Company pattern (first@) learned from a public commit by a team member",
+   "source": "https://github.com/lab0-ai/xppc-macos"
+  },
+  "manish-reddy-material-depot": {
+   "email": "manish@materialdepot.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "sarthak-agrawal-material-depot": {
+   "email": "sarthak@materialdepot.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "akshay-sanghai-mysivi": {
+   "email": "akshay@mysivi.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "shivam-gupta-mysivi": {
+   "email": "shivam@mysivi.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "anoop-jaiswal-mysivi": {
+   "email": "anoop@mysivi.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "mitul-mehta-national-finance-olympiad": {
+   "email": "mitul@nationalfinanceolympiad.com",
+   "confidence": "high",
+   "method": "Found in the founder's own public git commits",
+   "source": "https://github.com/Streak-Tech/nfo-stadia-get-app/commit/c2399920edeb6bc72ba81b9b01efa85e4d57fcf7"
+  },
+  "shiv-bidani-national-finance-olympiad": {
+   "email": "shiv@nationalfinanceolympiad.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "nitish-sahni-paasa": {
+   "email": "nitish@paasa.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "sparsh-sharma-paasa": {
+   "email": "sparsh@paasa.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "prashant-upadhyay-primevault": {
+   "email": "prashant@primevault.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "vivek-kumar-primevault": {
+   "email": "vivek@primevault.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "shourya-vir-jain-ramain": {
+   "email": "shourya@ramain.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "vansh-ramani-ramain": {
+   "email": "vansh@ramain.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "anirudh-pupneja-redapto": {
+   "email": "anirudh@redapto.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "arjun-maheswaran-rowboat-labs": {
+   "email": "arjun@rowboatlabs.com",
+   "confidence": "medium",
+   "method": "Company pattern (first@) learned from a public commit by a team member",
+   "source": "https://github.com/rowboatlabs/apps-registry"
+  },
+  "ramnique-singh-rowboat-labs": {
+   "email": "ramnique@rowboatlabs.com",
+   "confidence": "medium",
+   "method": "Company pattern (first@) learned from a public commit by a team member",
+   "source": "https://github.com/rowboatlabs/apps-registry"
+  },
+  "ankit-parasher-salt": {
+   "email": "ankit@salt.pe",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "udita-pal-salt": {
+   "email": "udita@salt.pe",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "vishnu-vinjam-shortloop": {
+   "email": "vishnu@shortloop.dev",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "sumit-mulchandani-shortloop": {
+   "email": "sumit@shortloop.dev",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "deepak-thakur-shortloop": {
+   "email": "deepak@shortloop.dev",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "apoorve-singhal-slidely-ai": {
+   "email": "apoorve@slidely.ai",
+   "confidence": "medium",
+   "method": "Company pattern (first@) learned from a public commit by a team member",
+   "source": "https://github.com/Slidely-AI/slidely-claude-plugin"
+  },
+  "nikhil-shah-slidely-ai": {
+   "email": "nikhil@slidely.ai",
+   "confidence": "medium",
+   "method": "Company pattern (first@) learned from a public commit by a team member",
+   "source": "https://github.com/Slidely-AI/slidely-claude-plugin"
+  },
+  "vamsee-koneru-spadeworks": {
+   "email": null,
+   "confidence": "none",
+   "method": "No MX: domain does not receive mail",
+   "source": null
+  },
+  "vimal-singh-rathore-superkalam": {
+   "email": "vimal@superkalam.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "aseem-gupta-superkalam": {
+   "email": "aseem@superkalam.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "manish-chauhan-surebright": {
+   "email": "manish@surebright.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "sanket-munjal-surebright": {
+   "email": "sanket@surebright.com",
+   "confidence": "high",
+   "method": "Found in the founder's own public git commits",
+   "source": "https://github.com/SureBright-Technologies-Inc/magento-sb-integration/commit/9ca8b112725fdc0359fc8fa5a8e361f44efd834c"
+  },
+  "rishi-laddha-waybill": {
+   "email": "rishi@waybill.to",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "tushar-goyal-waybill": {
+   "email": "tushar@waybill.to",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "aniket-gupta-xpay": {
+   "email": "aniket@xpaycheckout.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "rakshit-bansal-xpay": {
+   "email": "rakshit@xpaycheckout.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "ashutosh-purohit-yenmo": {
+   "email": "ashutosh@yenmo.in",
+   "confidence": "high",
+   "method": "Listed on the company website",
+   "source": "https://yenmo.in/terms"
+  },
+  "aryan-agarwal-yenmo": {
+   "email": "aryan@yenmo.in",
+   "confidence": "high",
+   "method": "Listed on the company website",
+   "source": "https://yenmo.in/privacy"
+  },
+  "sourav-choraria-infinity": {
+   "email": "sourav@infinityapp.in",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "sidharth-choraria-infinity": {
+   "email": "sidharth@infinityapp.in",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "sanjay-mandava-landeed": {
+   "email": "sanjay@landeed.com",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "j-richards-landeed": {
+   "email": "jonathan@landeed.com",
+   "confidence": "high",
+   "method": "Found in the founder's own public git commits",
+   "source": "https://github.com/Landeed/landeed_interview_serde/commit/e2cbc2735ccb06f6dd1e6a4c240047c3ad11ccad"
+  },
+  "vivaan-baid-optifye-ai": {
+   "email": "vivaan@optifye.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  },
+  "kushal-mohta-optifye-ai": {
+   "email": "kushal@optifye.ai",
+   "confidence": "low",
+   "method": "Most common founder pattern (first@) + valid MX",
+   "source": null
+  }
+ }
+}

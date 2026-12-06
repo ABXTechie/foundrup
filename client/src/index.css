@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* FoundrUp dark theme. Components use plain Tailwind names (slate/indigo/emerald…);
+   the palette is remapped here so the whole app is themed from one place. */
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+
+  /* neutrals (inverted: 50 = background, 900 = brightest text) */
+  --color-white: #121214;
+  --color-slate-50: #09090a;
+  --color-slate-100: #1b1b1f;
+  --color-slate-200: #26262b;
+  --color-slate-300: #3a3a41;
+  --color-slate-400: #74747e;
+  --color-slate-500: #9696a0;
+  --color-slate-600: #b3b3bc;
+  --color-slate-700: #cdcdd4;
+  --color-slate-800: #e4e4ea;
+  --color-slate-900: #f6f5f3;
+
+  /* accent: ember orange */
+  --color-indigo-50: rgb(255 122 48 / 0.08);
+  --color-indigo-100: rgb(255 122 48 / 0.16);
+  --color-indigo-200: rgb(255 122 48 / 0.32);
+  --color-indigo-300: #ffa36b;
+  --color-indigo-400: #ff9152;
+  --color-indigo-500: #ff7a30;
+  --color-indigo-600: #ff7a30;
+  --color-indigo-700: #ffa36b;
+
+  /* status tints */
+  --color-emerald-50: rgb(16 185 129 / 0.10);  --color-emerald-100: rgb(16 185 129 / 0.18);
+  --color-emerald-600: #34d399; --color-emerald-700: #6ee7b7; --color-emerald-800: #a7f3d0;
+  --color-amber-50: rgb(245 158 11 / 0.10);    --color-amber-100: rgb(245 158 11 / 0.18);
+  --color-amber-600: #fbbf24; --color-amber-700: #fcd34d; --color-amber-900: #fde68a;
+  --color-sky-50: rgb(14 165 233 / 0.10);      --color-sky-100: rgb(14 165 233 / 0.18);
+  --color-sky-600: #38bdf8; --color-sky-700: #7dd3fc; --color-sky-800: #bae6fd;
+  --color-violet-50: rgb(139 92 246 / 0.12);   --color-violet-100: rgb(139 92 246 / 0.2);
+  --color-violet-600: #a78bfa; --color-violet-700: #c4b5fd;
+  --color-rose-50: rgb(244 63 94 / 0.10);      --color-rose-100: rgb(244 63 94 / 0.18);
+  --color-rose-600: #fb7185; --color-rose-700: #fda4af;
+}
+
+:root { color-scheme: dark; }
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+  background-image: radial-gradient(1200px 500px at 70% -10%, rgb(255 122 48 / 0.10), transparent 60%);
+  background-attachment: fixed;
+}
+h1, .display { font-family: var(--font-serif); font-weight: 400; letter-spacing: -0.01em; }
+h1 em, .display em { @apply text-indigo-500; font-style: italic; }
+::selection { background: rgb(255 122 48 / 0.35); }
+
+@utility card { @apply bg-white rounded-2xl border border-slate-200; box-shadow: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 10px 30px -15px rgb(0 0 0 / 0.6); }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer; }
+@utility btn-primary {
+  @apply btn;
+  color: #1a0d05;
+  background: linear-gradient(180deg, #ffa063 0%, #ff7a30 55%, #f0651c 100%);
+  box-shadow: 0 8px 24px -10px rgb(255 122 48 / 0.7), inset 0 1px 0 rgb(255 255 255 / 0.35);
+  &:hover:not(:disabled) { filter: brightness(1.07); }
+}
+@utility btn-ghost { @apply btn bg-transparent border border-slate-300 text-slate-800 hover:bg-slate-100; }
+@utility input { @apply w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 outline-none focus:border-indigo-400 focus:ring-4 focus:ring-indigo-100 transition; }
+@utility label { @apply block text-[11px] font-semibold uppercase tracking-[0.08em] text-slate-500 mb-1.5; }
+@utility chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium; }

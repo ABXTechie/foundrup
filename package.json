@@ -1,0 +1,35 @@
+{
+  "name": "foundrup",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FoundrUp - AI cold-email tool to reach founders of Indian startups",
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,magenta \"node --watch --env-file-if-exists=.env server/dev.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/dev.js",
+    "find-emails": "node --env-file-if-exists=.env scripts/find-emails.js",
+    "import-yc": "node --env-file-if-exists=.env scripts/import-yc.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.2",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.3",
+    "unpdf": "^2.2.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "concurrently": "^10.1.0",
+    "lucide-react": "^1.88.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.1"
+  }
+}
