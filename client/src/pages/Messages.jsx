@@ -168,7 +168,7 @@ function DraftQueue({ drafts, reload, setError, onScheduled }) {
               <button type="button" className="btn-primary" onClick={sendNow} disabled={!!busy || !cur.subject.trim() || !cur.body.trim()}>{busy === 'send' ? <Spinner /> : <Send className="h-4 w-4" />}Send test now</button>
             </div>
           </div>
-          <p className="text-xs text-slate-400">Test mode: every email is delivered to your own inbox, never to the founder.</p>
+          <p className="text-xs text-slate-400">Test mode: every email goes to a test inbox, never to the founder.</p>
           {notice && (
             <div className="rounded-xl px-4 py-3 text-sm flex items-start gap-2 bg-emerald-50 text-emerald-800 ring-1 ring-emerald-100">
               <CheckCircle2 className="h-4 w-4 mt-0.5 shrink-0" />

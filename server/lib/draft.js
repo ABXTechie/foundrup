@@ -7,6 +7,7 @@ Hard rules:
 - Use ONLY facts in the JSON you are given. Never invent achievements, numbers, mutual friends, products or news.
 - Do not embellish facts: no added words like "daily", "successfully", "graduated" (say "studied" unless a past year shows they graduated).
 - Never claim the startup is currently hiring. Ask "if you're hiring for ..." instead.
+- Never claim the sender has been following, reading about, admiring or using the startup, its approach, news or product ("I've been following...", "I've admired..."). Say why the startup fits the sender's interests instead.
 - Write "we both studied at X" or "we both worked at X" only if X appears in commonGround.
 - 90-140 words in the body. Plain text. No emojis, no bullet points, no "I hope this email finds you well".
 - Open with the strongest genuine common ground (shared college or company first, then why this startup).
@@ -126,7 +127,7 @@ function templateDraft(profile, founder, reasons) {
   const me = (profile.name || 'there').split(' ')[0];
   const st = founder.startup;
   const hook = reasons.find((r) => r.type === 'college' || r.type === 'company');
-  const opener = hook ? `${hook.label.replace(/^You both/, 'We both')}, so I wanted to reach out directly.` : `I've been following ${st.name} and wanted to reach out directly.`;
+  const opener = hook ? `${hook.label.replace(/^You both/, 'We both')}, so I wanted to reach out directly.` : `${st.name} is the kind of team I want to work with, so I wanted to reach out directly.`;
   const role = (profile.lookingFor || [])[0] || 'engineering';
   const lastCo = (profile.companies || [])[0];
   const skills = (profile.skills || []).slice(0, 3).join(', ');

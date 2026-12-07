@@ -195,7 +195,7 @@ export default function FounderPage() {
                 <button className="btn-ghost" onClick={save} disabled={!!state}>{state === 'saving' ? <Spinner /> : <Save className="h-4 w-4" />}Save draft</button>
                 <button className="btn-primary ml-auto" onClick={send} disabled={!!state || scheduled || !draft.subject || !draft.body}>{state === 'sending' ? <Spinner /> : <Send className="h-4 w-4" />}Send test to myself</button>
               </div>
-              <p className="text-xs text-slate-400">Test mode: the email goes to your own inbox, never to {first}. To send in a batch at a set time, use <Link to="/messages" className="underline">Messages</Link>.</p>
+              <p className="text-xs text-slate-400">Test mode: the email goes to a test inbox, never to {first}. To send in a batch at a set time, use <Link to="/messages" className="underline">Messages</Link>.</p>
             </>
           )}
 
