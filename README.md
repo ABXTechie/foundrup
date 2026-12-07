@@ -3,11 +3,13 @@
 **Reach the founders you actually want to work with.**
 Upload your CV, and FoundrUp ranks founders of Indian startups by what you share with them (college, past company, skills, interests). It explains *why* each one is a match, finds their likely email, writes a short personal email from real facts only, and tracks what happened next.
 
-> Built for the Proofr tech internship assignment, using mpped.com as the reference. Test mode only: every email is delivered to **your own inbox**, never to a founder.
+**Live app: https://foundrup.vercel.app** · No sign-up needed · [Methodology](METHODOLOGY.md)
+
+> Built for the Proofr tech internship assignment, with Mapped (mpped.com) as the reference: its workflow was rebuilt from the landing-page product video, since the tool is paywalled. Test mode only: every email goes to a test inbox (Ethereal on the hosted app, with a link to open the sent email), never to a founder.
 
 ## Try it in 60 seconds
 
-Open the app → **Try it with a sample CV** → **Save & find founders** → **Top 5** → **Generate 5 emails** → review them in **Messages** → **Send test now** or **Schedule**. Nothing reaches a founder: every email goes to a test inbox.
+Open **https://foundrup.vercel.app** → **Try it with a sample CV** → **Save & find founders** → **Top 5** → **Generate 5 emails** → review them in **Messages** → **Send test now** or **Schedule**. Nothing reaches a founder: every email goes to a test inbox.
 
 ## The flow
 
