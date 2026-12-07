@@ -1,15 +1,20 @@
-# FoundrUp: Methodology (draft, rewrite in your own words before pasting into Google Docs)
+# FoundrUp: Methodology
+
+**Live tool:** https://foundrup.vercel.app · **Code:** https://github.com/ABXTechie/foundrup
+
+**Try it in 60 seconds:** open the link → *Try it with a sample CV* → *Save & find founders* → *Top 5* → *Generate 5 emails* → review → *Send test now* (opens the real sent email in a test inbox) or *Schedule*. No sign-up, and nothing is ever sent to a founder.
 
 ## 1. Approach
 **The problem:** a student wants to work at a startup, but cold emails fail for three reasons: they go to the wrong people, they're generic, and they go to founders who never read their inbox. Mapped solves this for investment banking: know the user, find the right people, rank them by common ground, write a personal email, track it. My job was to build that loop for **Indian startups**, with my own database, using only free and open tools.
 
-**What I built:** a web app that runs the whole loop. (1) CV upload → AI extracts facts → the user confirms them and answers 3 questions. (2) Founders ranked by common ground *and* by how likely they are to reply, with every point explained; tick people one by one or "Top 10". (3) Founder profile with a bio, sources, and an email card that shows how the email was found and the evidence. (4) **Bulk generate** → a review queue (editor on the left, founder profile on the right, previous/next) → send a test now, or **schedule the batch** across chosen days and a time window. (5) Outbox, outreach tracker (statuses, notes, reply rate, follow-up flags), AI **follow-ups** and **thank-you** emails that build on the thread, and a **meetings calendar**.
+**What I built:** a web app that runs the whole loop. (1) CV upload → AI extracts facts → the user confirms them and answers 3 questions. (2) Founders ranked by common ground *and* by how likely they are to reply, with every point explained; tick people one by one or pick the "Top 5 / 10 / 25"; a card view and a table view. (3) Founder profile with a bio, sources, and an email card that shows how the email was found and the evidence. (4) **Bulk generate** → a review queue (editor on the left, founder profile on the right, previous/next) → send a test now, or **schedule the batch** across chosen days and a time window. (5) Outbox, outreach tracker (statuses, notes, reply rate, follow-up flags), AI **follow-ups** and **thank-you** emails that build on the thread, and a **meetings calendar**.
 
 **From a minimal brief to a product:** Mapped is now paywalled, so I did not sign up. I studied the product video on its landing page frame by frame and wrote down the loop it shows: upload resume → "finding people for you" → a people table with checkboxes → "Generate emails" with a progress bar → a Messages review screen (subject + body on the left, the person's experience and education on the right, previous / next / send) → "When should these emails start?" (sending days, a time window per day) → a meetings calendar. I rebuilt that loop for Indian startups and cut everything not on it. I built the data and matching first (the core value), then the AI steps, then the UI. Key decisions:
 - **Matching is rules, not AI:** instant, free, explainable ("+35: you both studied at IIT Bombay") and easy to debug.
 - **AI only where it beats rules:** reading messy CVs, restructuring public bios, and writing natural emails.
 - **"Will they reply?" is a ranking signal.** A perfect match with a unicorn CEO is worth less than a good match with a 10-person YC team whose founder reads every email.
 - **Everything has a no-key fallback**, so the demo never breaks.
+- **Zero-friction demo:** a landing page and a one-click sample CV, so a reviewer goes from link to generated emails in about a minute without uploading anything.
 
 ## 2. Data sourcing
 **87 startups, 172 founders**, in two layers:
@@ -83,7 +88,7 @@ Founder emails aren't on listing pages, so the pipeline (`scripts/find-emails.js
 - Rules: use only these facts; no embellishing ("daily", "graduated"); never claim the startup is hiring (ask "if you're hiring"); say "we both studied at X" only if X is in the common ground. I added these after catching the model writing "graduated" for a current student and "use daily" for a project.
 - 90–140 words, strongest common ground first, one small ask. Three tones.
 - The user reviews and edits every email. Generation is bulk, sending is not blind: scheduling only works on drafts the user has seen in the queue, and sends are spread through a time window (default 10:00–14:00, max 10 a day) so they read like personal notes.
-- Follow-ups and thank-yous get the previous email (and the user's own chat notes) as facts, with an extra rule I added after the model wrote "I've enjoyed following your recent launches": never claim to have followed the startup's news. Without an AI key, the thank-you template does not paraphrase the notes, because a template can't check them.
+- Follow-ups and thank-yous get the previous email (and the user's own chat notes) as facts, with an extra rule I added after the model wrote "I've enjoyed following your recent launches": never claim to have followed the startup's news. While testing the live deployment I caught a first email saying "I've been following Razorpay's approach", so the same rule now applies to first emails too: say why the startup fits the sender's interests, never claim to have followed it. Without an AI key, the thank-you template does not paraphrase the notes, because a template can't check them.
 
 ## 5. Tools and AI used
 - **OpenAI gpt-oss-120b (open-weight, Apache-2.0)** on Groq's free tier: CV extraction, bio restructuring, email writing. I started on Llama 3.3 70B, but Groq retired it, so I switched with one environment variable. The client is OpenAI-compatible, so local Ollama works too.
@@ -94,7 +99,7 @@ Founder emails aren't on listing pages, so the pipeline (`scripts/find-emails.js
 
 ## 6. Tech stack and architecture
 React 19 + Vite + Tailwind v4 → Express 5 API (one Vercel serverless function at `/api/*`) → MongoDB Atlas (profiles, outreach) + versioned data files (startups, email evidence) + Groq (LLM) + DNS-over-HTTPS + Nodemailer. Offline scripts: `import-yc.js` (sourcing) and `find-emails.js` (email discovery). A small scheduler sends due emails (every minute locally, or via a cron hitting `/api/outreach/process-due`), and a claim step makes sure each one goes out once.
-- **Tested:** 23 automated tests (Node's built-in runner) cover matching, the data file, email patterns, CV parsing, drafting, the scheduler and the full API flow, fully offline.
+- **Tested:** 23 automated tests (Node's built-in runner) cover matching, the data file, email patterns, CV parsing, drafting, the scheduler and the full API flow, fully offline. I also ran the full reviewer path end to end on the live Vercel deployment (sample CV → ranking → 5 AI drafts → test send → scheduled batch).
 - **MERN:** the stack I know best, so I can explain every line.
 - **Vercel instead of Render:** no 30–50 s cold start, and one link for frontend + API.
 - **Data as versioned files:** reproducible, reviewable in git, zero DB reads to rank.
@@ -114,7 +119,7 @@ React 19 + Vite + Tailwind v4 → Express 5 API (one Vercel serverless function 
 - Cut on purpose: Gmail OAuth sending, open tracking, *automatic* follow-up sequences (follow-ups are drafted for you but sent by you), calendar sync for meetings, LinkedIn data (against its terms).
 
 ## 9. Beyond the product
-**Other cold-outreach tools I looked at, and what I'd take from each** (based on their public product pages; verify details before quoting):
+**Other cold-outreach tools I looked at, and what I'd take from each** (based on their public product pages):
 | Tool | What it does well | What I'd borrow |
 |---|---|---|
 | Mapped (reference) | Resume → ranked people → bulk personal drafts → scheduled sends → meetings | The whole loop; already rebuilt here |
