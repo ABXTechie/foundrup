@@ -90,10 +90,11 @@ Founder emails aren't on listing pages, so the pipeline (`scripts/find-emails.js
 - **Claude Code** (AI coding agent): scaffolding, writing and debugging code, browser testing. I reviewed and understand every file.
 - **yc-oss** open dataset + public YC company pages: startup sourcing.
 - Free infrastructure: Cloudflare DNS-over-HTTPS, the GitHub REST API, Nodemailer + Ethereal / Gmail, MongoDB Atlas M0, Vercel Hobby.
-- **mpped.com** for the flow; Proofr's highfinanceresidency.com as the design-taste reference (dark, editorial serif, ember accent).
+- **Mapped's landing-page product video** for the flow (the tool is now paywalled, so I did not sign up); Proofr's highfinanceresidency.com as the design-taste reference (dark, editorial serif, ember accent).
 
 ## 6. Tech stack and architecture
-React 19 + Vite + Tailwind v4 → Express 5 API (one Vercel serverless function at `/api/*`) → MongoDB Atlas (profiles, outreach) + versioned data files (startups, email evidence) + Groq (LLM) + DNS-over-HTTPS + Nodemailer. Offline scripts: `import-yc.js` (sourcing) and `find-emails.js` (email discovery).
+React 19 + Vite + Tailwind v4 → Express 5 API (one Vercel serverless function at `/api/*`) → MongoDB Atlas (profiles, outreach) + versioned data files (startups, email evidence) + Groq (LLM) + DNS-over-HTTPS + Nodemailer. Offline scripts: `import-yc.js` (sourcing) and `find-emails.js` (email discovery). A small scheduler sends due emails (every minute locally, or via a cron hitting `/api/outreach/process-due`), and a claim step makes sure each one goes out once.
+- **Tested:** 23 automated tests (Node's built-in runner) cover matching, the data file, email patterns, CV parsing, drafting, the scheduler and the full API flow, fully offline.
 - **MERN:** the stack I know best, so I can explain every line.
 - **Vercel instead of Render:** no 30–50 s cold start, and one link for frontend + API.
 - **Data as versioned files:** reproducible, reviewable in git, zero DB reads to rank.

@@ -5,6 +5,10 @@ Upload your CV, and FoundrUp ranks founders of Indian startups by what you share
 
 > Built for the Proofr tech internship assignment, using mpped.com as the reference. Test mode only: every email is delivered to **your own inbox**, never to a founder.
 
+## Try it in 60 seconds
+
+Open the app → **Try it with a sample CV** → **Save & find founders** → **Top 5** → **Generate 5 emails** → review them in **Messages** → **Send test now** or **Schedule**. Nothing reaches a founder: every email goes to a test inbox.
+
 ## The flow
 
 1. **Your background**: upload a CV (PDF) or paste text. gpt-oss-120b (open-weight) extracts education, companies, skills, interests and highlights. You review them and answer 3 quick questions (roles, sectors, cities).
