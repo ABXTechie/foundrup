@@ -1,14 +1,17 @@
 import { useEffect, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, GraduationCap, Briefcase, MapPin, Globe, Sparkles, Send, Save, Mail, ShieldCheck, ShieldAlert, CheckCircle2, ExternalLink, Users } from 'lucide-react';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
+import { ArrowLeft, GraduationCap, Briefcase, MapPin, Globe, Sparkles, Send, Save, Mail, ShieldCheck, ShieldAlert, CheckCircle2, ExternalLink, Users, CalendarClock, History } from 'lucide-react';
 import { api } from '../api.js';
 import { Avatar, ScoreRing, StatusBadge, ReachBadge, REASON_STYLE, Spinner, ErrorNote } from '../components/ui.jsx';
 
 const TONES = [['warm', 'Warm'], ['direct', 'Direct'], ['bold', 'Bold']];
+const KINDS = [['first', 'First email'], ['followup', 'Follow-up'], ['thanks', 'Thank-you']];
 const CONF = { high: 'bg-emerald-50 text-emerald-700', medium: 'bg-amber-50 text-amber-700', low: 'bg-slate-100 text-slate-500', none: 'bg-rose-50 text-rose-700' };
 
 export default function FounderPage() {
   const { id } = useParams();
+  const [params] = useSearchParams();
+  const [kind, setKind] = useState(() => (KINDS.some(([k]) => k === params.get('kind')) ? params.get('kind') : 'first'));
   const [f, setF] = useState(null);
   const [email, setEmail] = useState(null);
   const [draft, setDraft] = useState({ subject: '', body: '' });
@@ -20,9 +23,14 @@ export default function FounderPage() {
   useEffect(() => {
     api.founder(id).then((d) => {
       setF(d);
-      if (d.outreach?.body) setDraft({ subject: d.outreach.subject, body: d.outreach.body });
+      const o = d.outreach;
+      // Show the saved draft, unless it is just the email already sent and we're writing the next one.
+      const lastSentBody = o?.thread?.at(-1)?.body;
+      if (o?.body && !(kind !== 'first' && o.body === lastSentBody)) setDraft({ subject: o.subject, body: o.body });
+      if (o?.kind && o.kind !== 'first' && o.body !== lastSentBody) setKind(o.kind);
     }).catch((e) => setError(e.message));
     api.findEmail(id).then(setEmail).catch(() => {});
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id]);
 
   const run = async (kind, fn) => {
@@ -32,7 +40,7 @@ export default function FounderPage() {
   };
 
   const generate = () => run('drafting', async () => {
-    const d = await api.draft(id, tone);
+    const d = await api.draft(id, tone, kind);
     setDraft({ subject: d.subject, body: d.body });
     if (d.source === 'template') setNotice({ type: 'info', text: 'No AI key configured, so a template was used. Edit it before sending.' });
     setF((x) => ({ ...x, outreach: { ...(x.outreach || {}), status: x.outreach?.status || 'draft' } }));
@@ -54,6 +62,9 @@ export default function FounderPage() {
   const st = f.startup;
   const words = draft.body.trim() ? draft.body.trim().split(/\s+/).length : 0;
   const first = f.name.split(' ')[0];
+  const thread = f.outreach?.thread || [];
+  const scheduled = f.outreach?.status === 'scheduled';
+  const pickKind = (k) => { setKind(k); setDraft({ subject: '', body: '' }); setNotice(null); };
 
   return (
     <div>
@@ -149,6 +160,13 @@ export default function FounderPage() {
         <section className="card p-6 xl:sticky xl:top-6 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <h2 className="font-semibold text-slate-900">Email to {first}</h2>
+            {thread.length > 0 && (
+              <div className="flex rounded-xl bg-slate-100 p-1 text-xs w-full sm:w-auto">
+                {KINDS.map(([k, label]) => (
+                  <button key={k} type="button" onClick={() => pickKind(k)} className={`px-3 py-1.5 rounded-lg font-medium cursor-pointer ${kind === k ? 'bg-white shadow-sm text-slate-900' : 'text-slate-500'}`}>{label}</button>
+                ))}
+              </div>
+            )}
             <div className="flex rounded-xl bg-slate-100 p-1 text-xs">
               {TONES.map(([k, label]) => (
                 <button key={k} onClick={() => setTone(k)} className={`px-3 py-1.5 rounded-lg font-medium cursor-pointer ${tone === k ? 'bg-white shadow-sm text-slate-900' : 'text-slate-500'}`}>{label}</button>
@@ -159,8 +177,8 @@ export default function FounderPage() {
           {!draft.body && state !== 'drafting' ? (
             <div className="rounded-2xl border-2 border-dashed border-slate-200 p-8 text-center">
               <Sparkles className="h-8 w-8 text-indigo-500 mx-auto mb-3" />
-              <p className="text-sm text-slate-600 mb-4">Write a short email built only from real facts: what you and {first} have in common, and why {st.name}.</p>
-              <button className="btn-primary" onClick={generate}><Sparkles className="h-4 w-4" />Write my email</button>
+              <p className="text-sm text-slate-600 mb-4">{kind === 'followup' ? `A short, polite follow-up to your last email, with one new detail about you.` : kind === 'thanks' ? `A thank-you after your chat with ${first}. Add what you discussed to the Notes in Outreach first, so it can mention it.` : `Write a short email built only from real facts: what you and ${first} have in common, and why ${st.name}.`}</p>
+              <button className="btn-primary" onClick={generate} disabled={scheduled}><Sparkles className="h-4 w-4" />{kind === 'followup' ? 'Write follow-up' : kind === 'thanks' ? 'Write thank-you' : 'Write my email'}</button>
             </div>
           ) : (
             <>
@@ -173,11 +191,11 @@ export default function FounderPage() {
                 </div>
               </div>
               <div className="flex flex-wrap gap-2">
-                <button className="btn-ghost" onClick={generate} disabled={!!state}>{state === 'drafting' ? <Spinner /> : <Sparkles className="h-4 w-4" />}Rewrite</button>
+                <button className="btn-ghost" onClick={generate} disabled={!!state || scheduled}>{state === 'drafting' ? <Spinner /> : <Sparkles className="h-4 w-4" />}Rewrite</button>
                 <button className="btn-ghost" onClick={save} disabled={!!state}>{state === 'saving' ? <Spinner /> : <Save className="h-4 w-4" />}Save draft</button>
-                <button className="btn-primary ml-auto" onClick={send} disabled={!!state || !draft.subject || !draft.body}>{state === 'sending' ? <Spinner /> : <Send className="h-4 w-4" />}Send test to myself</button>
+                <button className="btn-primary ml-auto" onClick={send} disabled={!!state || scheduled || !draft.subject || !draft.body}>{state === 'sending' ? <Spinner /> : <Send className="h-4 w-4" />}Send test to myself</button>
               </div>
-              <p className="text-xs text-slate-400">Test mode: the email goes to your own inbox, never to {first}.</p>
+              <p className="text-xs text-slate-400">Test mode: the email goes to your own inbox, never to {first}. To send in a batch at a set time, use <Link to="/messages" className="underline">Messages</Link>.</p>
             </>
           )}
 
@@ -188,7 +206,27 @@ export default function FounderPage() {
                 {notice.type === 'ok' && f.outreach?.status === 'sent' && <> <Link to="/outreach" className="underline">Track it in Outreach →</Link></>}</div>
             </div>
           )}
+          {scheduled && (
+            <div className="rounded-xl px-4 py-3 text-sm flex items-start gap-2 bg-indigo-50 text-indigo-700 ring-1 ring-indigo-100">
+              <CalendarClock className="h-4 w-4 mt-0.5 shrink-0" />
+              <span>Scheduled for {new Date(f.outreach.scheduledAt).toLocaleString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })}. <Link to="/messages" className="underline">Manage in the Outbox</Link>.</span>
+            </div>
+          )}
           <ErrorNote error={error} />
+          {thread.length > 0 && (
+            <details className="pt-2 border-t border-slate-100">
+              <summary className="cursor-pointer text-sm text-slate-600 flex items-center gap-2"><History className="h-4 w-4" />Sent so far ({thread.length})</summary>
+              <ol className="mt-3 space-y-3">
+                {thread.map((m, i) => (
+                  <li key={i} className="rounded-xl bg-slate-100 p-3 text-xs">
+                    <div className="flex justify-between text-slate-500 mb-1"><span className="capitalize">{m.kind === 'thanks' ? 'Thank-you' : m.kind === 'followup' ? 'Follow-up' : 'First email'}</span><span>{new Date(m.sentAt).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })}</span></div>
+                    <div className="font-medium text-slate-800">{m.subject}</div>
+                    <div className="whitespace-pre-line text-slate-600 mt-1">{m.body}</div>
+                  </li>
+                ))}
+              </ol>
+            </details>
+          )}
         </section>
       </div>
     </div>

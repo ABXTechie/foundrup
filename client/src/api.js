@@ -31,8 +31,11 @@ export const api = {
   matches: (params = {}) => request(`/matches?${new URLSearchParams(Object.entries(params).filter(([, v]) => v))}`),
   founder: (id) => request(`/founders/${id}`),
   findEmail: (id) => request(`/founders/${id}/email`),
-  draft: (id, tone) => request(`/founders/${id}/draft`, { method: 'POST', body: { tone } }),
+  draft: (id, tone, kind) => request(`/founders/${id}/draft`, { method: 'POST', body: { tone, kind } }),
   saveOutreach: (id, patch) => request(`/outreach/${id}`, { method: 'PUT', body: patch }),
   send: (id, subject, body) => request(`/outreach/${id}/send`, { method: 'POST', body: { subject, body } }),
   outreach: () => request('/outreach'),
+  discard: (id) => request(`/outreach/${id}`, { method: 'DELETE' }),
+  schedule: (opts) => request('/outreach/schedule', { method: 'POST', body: opts }),
+  unschedule: (id) => request(`/outreach/${id}/unschedule`, { method: 'POST' }),
 };

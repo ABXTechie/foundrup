@@ -9,7 +9,8 @@
     "build": "vite build",
     "start": "node --env-file-if-exists=.env server/dev.js",
     "find-emails": "node --env-file-if-exists=.env scripts/find-emails.js",
-    "import-yc": "node --env-file-if-exists=.env scripts/import-yc.js"
+    "import-yc": "node --env-file-if-exists=.env scripts/import-yc.js",
+    "test": "node --test \"test/*.test.js\""
   },
   "engines": {
     "node": ">=20"

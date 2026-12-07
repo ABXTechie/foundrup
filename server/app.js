@@ -3,7 +3,8 @@ import multer from 'multer';
 import { founders, getFounder, domainEvidence, SECTORS, CITIES, STARTUP_COUNT } from './lib/founders.js';
 import { rankFounders, scoreFounder, ROLES } from './lib/match.js';
 import { pdfToText, extractProfile } from './lib/cv.js';
-import { draftEmail } from './lib/draft.js';
+import { draftEmail, KINDS } from './lib/draft.js';
+import { planSchedule } from './lib/schedule.js';
 import { findFounderEmail } from './lib/emailFinder.js';
 import { sendTestEmail, mailMode } from './lib/mailer.js';
 import { llmEnabled, MODEL } from './lib/llm.js';
@@ -83,37 +84,111 @@ api.post('/founders/:id/draft', needUser, wrap(async (req, res) => {
   if (!f) return res.status(404).json({ error: 'Founder not found' });
   const profile = await store.getProfile(req.userId);
   if (!profile?.name) return res.status(400).json({ error: 'Add your background first.' });
+  const kind = req.body?.kind || 'first';
+  if (!KINDS.includes(kind)) return res.status(400).json({ error: 'Invalid email kind' });
+  const existing = await store.getOutreach(req.userId, f.id);
+  if (existing && ['scheduled', 'sending'].includes(existing.status)) return res.status(409).json({ error: 'This email is scheduled. Unschedule it before rewriting.' });
+  const lastSent = existing?.thread?.at(-1) || (existing?.sentAt ? existing : null);
+  if (kind !== 'first' && !lastSent) return res.status(400).json({ error: 'Send the first email before writing a follow-up or thank-you.' });
   const { reasons } = scoreFounder(profile, f);
-  const draft = await draftEmail(profile, f, reasons, req.body?.tone);
-  await store.upsertOutreach(req.userId, f.id, { subject: draft.subject, body: draft.body });
-  res.json(draft);
+  const draft = await draftEmail(profile, f, reasons, req.body?.tone, kind, { original: lastSent || {}, notes: existing?.notes || '' });
+  await store.upsertOutreach(req.userId, f.id, { subject: draft.subject, body: draft.body, kind });
+  res.json({ ...draft, kind });
 }));
 
 // ---------- outreach ----------
 api.get('/outreach', needUser, wrap(async (req, res) => {
+  await processDue().catch((e) => console.error('processDue', e.message));
   const rows = await store.listOutreach(req.userId);
   res.json(rows.map((o) => ({ ...o, followUpDue: followUpDue(o), founder: getFounder(o.founderId) ? founderCard(getFounder(o.founderId)) : null })).filter((o) => o.founder));
 }));
 
+// Bulk scheduling: spread the selected drafts over preferred days and a time window.
+api.post('/outreach/schedule', needUser, wrap(async (req, res) => {
+  const { founderIds = [], days, start, end, tzOffset, perDay } = req.body || {};
+  if (!Array.isArray(founderIds) || founderIds.length === 0) return res.status(400).json({ error: 'Pick at least one email to schedule.' });
+  const rows = await Promise.all(founderIds.map((id) => store.getOutreach(req.userId, id)));
+  const missing = founderIds.filter((id, i) => !rows[i]?.subject?.trim() || !rows[i]?.body?.trim());
+  if (missing.length) return res.status(400).json({ error: `${missing.length} selected email(s) have no draft yet.` });
+  let plan;
+  try {
+    plan = planSchedule(founderIds, { days, start, end, tzOffset, perDay });
+  } catch (e) {
+    return res.status(400).json({ error: e.message });
+  }
+  const out = [];
+  for (const { founderId, at } of plan) out.push(await store.upsertOutreach(req.userId, founderId, { status: 'scheduled', scheduledAt: at }));
+  res.json({ scheduled: out.length, first: plan[0].at, last: plan.at(-1).at, rows: out });
+}));
+
+api.post('/outreach/:founderId/unschedule', needUser, wrap(async (req, res) => {
+  const o = await store.getOutreach(req.userId, req.params.founderId);
+  if (o?.status !== 'scheduled') return res.status(400).json({ error: 'This email is not scheduled.' });
+  res.json(await store.upsertOutreach(req.userId, req.params.founderId, { status: o.thread?.length ? 'sent' : 'draft', scheduledAt: null }));
+}));
+
 api.put('/outreach/:founderId', needUser, wrap(async (req, res) => {
   if (!getFounder(req.params.founderId)) return res.status(404).json({ error: 'Founder not found' });
-  const { subject, body, notes, status } = req.body || {};
-  if (status && !store.STATUSES.includes(status)) return res.status(400).json({ error: 'Invalid status' });
-  const patch = Object.fromEntries(Object.entries({ subject, body, notes, status }).filter(([, v]) => v !== undefined));
+  const { subject, body, notes, status, meetingAt } = req.body || {};
+  if (status && (!store.STATUSES.includes(status) || status === 'scheduled')) return res.status(400).json({ error: 'Invalid status' });
+  if (meetingAt && Number.isNaN(new Date(meetingAt).getTime())) return res.status(400).json({ error: 'Invalid meeting time' });
+  const patch = Object.fromEntries(Object.entries({ subject, body, notes, status, meetingAt: meetingAt === '' ? null : meetingAt }).filter(([, v]) => v !== undefined));
+  if (meetingAt && !status) patch.status = 'meeting';
   res.json(await store.upsertOutreach(req.userId, req.params.founderId, patch));
 }));
+
+api.delete('/outreach/:founderId', needUser, wrap(async (req, res) => {
+  const o = await store.getOutreach(req.userId, req.params.founderId);
+  if (!o) return res.status(404).json({ error: 'Not found' });
+  if (o.status !== 'draft') return res.status(400).json({ error: 'Only unsent drafts can be discarded.' });
+  await store.deleteOutreach(req.userId, req.params.founderId);
+  res.json({ ok: true });
+}));
+
+// One place that sends: used by "send now" and by the scheduler.
+async function deliver(userId, f, subject, body) {
+  const profile = (await store.getProfile(userId)) || {};
+  const existing = await store.getOutreach(userId, f.id);
+  const found = await findFounderEmail(f).catch(() => ({}));
+  const sent = await sendTestEmail({ fromName: profile.name, replyTo: profile.email, intendedTo: found.best, founderName: f.name, subject, body });
+  const sentAt = new Date();
+  const thread = [...(existing?.thread || []), { kind: existing?.kind || 'first', subject, body, sentAt, previewUrl: sent.previewUrl || undefined }];
+  // A follow-up or thank-you keeps a better status (replied / meeting) instead of going back to "sent".
+  const status = ['replied', 'meeting'].includes(existing?.status) ? existing.status : 'sent';
+  const row = await store.upsertOutreach(userId, f.id, { subject, body, status, sentAt, scheduledAt: null, lastError: null, thread, previewUrl: sent.previewUrl || undefined });
+  return { ...row, delivery: sent };
+}
 
 api.post('/outreach/:founderId/send', needUser, wrap(async (req, res) => {
   const f = getFounder(req.params.founderId);
   if (!f) return res.status(404).json({ error: 'Founder not found' });
   const { subject, body } = req.body || {};
   if (!subject?.trim() || !body?.trim()) return res.status(400).json({ error: 'Subject and body are required.' });
-  const profile = (await store.getProfile(req.userId)) || {};
-  const found = await findFounderEmail(f).catch(() => ({}));
-  const sent = await sendTestEmail({ fromName: profile.name, replyTo: profile.email, intendedTo: found.best, founderName: f.name, subject, body });
-  const row = await store.upsertOutreach(req.userId, f.id, { subject, body, status: 'sent', sentAt: new Date(), previewUrl: sent.previewUrl || undefined });
-  res.json({ ...row, delivery: sent });
+  res.json(await deliver(req.userId, f, subject, body));
 }));
+
+// Sends every scheduled email that is due. Runs every minute on the local server, on each
+// outreach load, and can be hit by an external cron on serverless hosting.
+let processing = null;
+export function processDue(now = new Date()) {
+  processing ||= (async () => {
+    const due = await store.listDue(now);
+    let sent = 0;
+    for (const o of due) {
+      const f = getFounder(o.founderId);
+      if (!f || !(await store.claimScheduled(o.userId, o.founderId))) continue;
+      try {
+        await deliver(o.userId, f, o.subject, o.body);
+        sent++;
+      } catch (e) {
+        await store.upsertOutreach(o.userId, o.founderId, { status: 'scheduled', lastError: e.message });
+      }
+    }
+    return { due: due.length, sent };
+  })().finally(() => { processing = null; });
+  return processing;
+}
+api.post('/outreach/process-due', wrap(async (req, res) => res.json(await processDue())));
 
 app.use('/api', api);
 app.use('/api', (req, res) => res.status(404).json({ error: 'Not found' }));

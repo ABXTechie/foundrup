@@ -19,7 +19,7 @@ export default function Outreach() {
 
   if (!rows) return <div className="py-20 grid place-items-center text-slate-400"><Spinner className="h-6 w-6" /></div>;
 
-  const contacted = rows.filter((r) => r.status !== 'draft');
+  const contacted = rows.filter((r) => r.thread?.length || r.sentAt);
   const replied = rows.filter((r) => ['replied', 'meeting'].includes(r.status));
   const stats = [
     { label: 'Contacted', value: contacted.length, icon: Send, cls: 'text-sky-600 bg-sky-50' },
@@ -75,11 +75,13 @@ export default function Outreach() {
                   </td>
                   <td className="px-4 py-3 whitespace-nowrap text-slate-600">
                     {fmt(r.sentAt)}
-                    {r.followUpDue && <div className="chip bg-amber-50 text-amber-700 mt-1">Follow up</div>}
+                    {r.status === 'scheduled' && <div className="text-xs text-indigo-700 mt-1">Goes out {new Date(r.scheduledAt).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })}</div>}
+                    {r.followUpDue && <Link to={`/people/${r.founderId}?kind=followup`} className="chip bg-amber-50 text-amber-700 mt-1 hover:underline">Write follow-up</Link>}
+                    {r.meetingAt && <div className="text-xs text-violet-700 mt-1">Meeting {new Date(r.meetingAt).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })}</div>}
                   </td>
                   <td className="px-4 py-3">
-                    <select className={`chip border-0 cursor-pointer outline-none ${STATUS[r.status]?.cls}`} value={r.status} onChange={(e) => update(r.founderId, { status: e.target.value })}>
-                      {Object.entries(STATUS).map(([k, v]) => <option key={k} value={k}>{v.label}</option>)}
+                    <select aria-label={`Status for ${r.founder.name}`} disabled={r.status === 'scheduled'} className={`chip border-0 cursor-pointer outline-none ${STATUS[r.status]?.cls}`} value={r.status} onChange={(e) => update(r.founderId, { status: e.target.value })}>
+                      {Object.entries(STATUS).filter(([k]) => k !== 'scheduled' || r.status === 'scheduled').map(([k, v]) => <option key={k} value={k}>{v.label}</option>)}
                     </select>
                   </td>
                   <td className="px-4 py-3">

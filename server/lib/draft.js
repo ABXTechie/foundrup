@@ -22,7 +22,77 @@ const TONES = {
   bold: 'Tone: confident and ambitious, show initiative.',
 };
 
-export async function draftEmail(profile, founder, reasons, tone = 'warm') {
+// Three email types, matching the reference flow: first email -> follow-up -> thank-you after the chat.
+export const KINDS = ['first', 'followup', 'thanks'];
+
+const FOLLOWUP_SYSTEM = `You write a short follow-up to a cold email a student sent to a startup founder who has not replied.
+Hard rules:
+- Use ONLY facts in the JSON. Never invent news, numbers or achievements.
+- Never claim the sender has followed, read about or used the startup's launches, news, blog or product: none of that is in the facts.
+- 40-70 words. Plain text. Polite, no guilt-tripping, no "just bumping this", no "circling back".
+- Add one small new reason or detail from the facts (a relevant skill or highlight) that the first email did not lead with.
+- Repeat the single low-effort ask. Address the founder by first name. Sign with the sender's first name.
+Return JSON: {"subject": "Re: <original subject>", "body": "..."}`;
+
+const THANKS_SYSTEM = `You write a short thank-you email from a student to a startup founder after a call or coffee chat.
+Hard rules:
+- Use ONLY facts in the JSON, including the sender's own notes from the chat. Never invent what was discussed.
+- Never claim the sender read or followed the startup's news or launches.
+- If notes are empty, keep it general and do not make up topics.
+- 50-90 words. Plain text. Thank them for their time, mention 1 specific thing from the notes if present, state the next step (for example, sending work samples or applying) without being pushy.
+- Address the founder by first name. Sign with the sender's first name.
+Return JSON: {"subject": "Thank you, <founder first name>", "body": "..."}`;
+
+export async function draftEmail(profile, founder, reasons, tone = 'warm', kind = 'first', context = {}) {
+  if (kind === 'followup' || kind === 'thanks') return draftLater(profile, founder, reasons, tone, kind, context);
+  return draftFirst(profile, founder, reasons, tone);
+}
+
+async function draftLater(profile, founder, reasons, tone, kind, { original = {}, notes = '' }) {
+  const facts = {
+    sender: { name: profile.name, headline: profile.headline, skills: (profile.skills || []).slice(0, 8), highlights: profile.highlights, lookingFor: profile.lookingFor },
+    founder: { name: founder.name, role: founder.role },
+    startup: { name: founder.startup.name, whatTheyDo: founder.startup.oneLiner },
+    commonGround: reasons.map((r) => r.label),
+    originalEmail: { subject: original.subject || '', body: original.body || '' },
+    sendersNotesFromChat: kind === 'thanks' ? notes : undefined,
+  };
+  if (llmEnabled()) {
+    try {
+      const out = await chatJSON(kind === 'followup' ? FOLLOWUP_SYSTEM : THANKS_SYSTEM, `${TONES[tone] || TONES.warm}\nFACTS:\n${JSON.stringify(facts, null, 2)}`, { temperature: 0.5, maxTokens: 400 });
+      if (out.subject && out.body) return { subject: out.subject.trim(), body: out.body.trim(), source: 'ai', kind };
+    } catch (err) {
+      console.error('LLM draft failed, using template:', err.message);
+    }
+  }
+  return { ...(kind === 'followup' ? followupTemplate(profile, founder, original) : thanksTemplate(profile, founder, notes)), source: 'template', kind };
+}
+
+function followupTemplate(profile, founder, original) {
+  const first = founder.name.split(' ')[0];
+  const me = (profile.name || 'there').split(' ')[0];
+  const extra = (profile.highlights || [])[0];
+  const role = (profile.lookingFor || [])[0] || 'engineering';
+  const subj = original.subject ? `Re: ${original.subject.replace(/^Re:\s*/i, '')}` : `Following up: ${role} at ${founder.startup.name}`;
+  return {
+    subject: subj,
+    body: `Hi ${first},\n\nI know your inbox is busy, so a quick follow-up on my note from last week.${extra ? ` One thing I didn't mention: ${extra.replace(/\.$/, '')}.` : ''}\n\nIf you're hiring for ${role} roles at ${founder.startup.name}, I'd love 15 minutes. And if it's not the right time, no worries at all.\n\nThanks,\n${me}`,
+  };
+}
+
+function thanksTemplate(profile, founder, notes) {
+  const first = founder.name.split(' ')[0];
+  const me = (profile.name || 'there').split(' ')[0];
+  // Without an AI key we don't rewrite the user's chat notes (that would risk inventing details);
+  // the user adds one specific line before sending.
+  void notes;
+  return {
+    subject: `Thank you, ${first}`,
+    body: `Hi ${first},\n\nThank you for taking the time to speak with me about ${founder.startup.name}. It was great to hear how the team thinks about the problem.\n\nAs a next step, I'll send over a short note with relevant work samples. Please let me know if there's anything else that would help.\n\nThanks again,\n${me}`,
+  };
+}
+
+async function draftFirst(profile, founder, reasons, tone = 'warm') {
   const facts = {
     sender: {
       name: profile.name,

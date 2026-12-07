@@ -2,7 +2,7 @@
 //  1. Take the startup's domain from our database.
 //  2. Check the domain's MX records (DNS) - proves the domain accepts email and tells us the provider.
 //  3. Generate the common founder address patterns, ranked by how often they appear at Indian startups.
-//  4. (Optional, scripts/check-emails.js) SMTP "RCPT TO" probe + catch-all test from a server with port 25 open.
+//  4. (Optional, scripts/find-emails.js --smtp) SMTP "RCPT TO" probe + catch-all test from a server with port 25 open.
 // Nothing here sends an email.
 import { promises as dns } from 'node:dns';
 
@@ -54,6 +54,8 @@ async function lookupMx(domain) {
 }
 
 export async function checkDomain(domain) {
+  // DNS_OFFLINE=1 (test suite): skip network lookups entirely.
+  if (process.env.DNS_OFFLINE === '1') return { domain, mx: [], provider: null, acceptsMail: false, lookupFailed: true };
   if (cache.has(domain)) return cache.get(domain);
   let mx = [];
   let lookupFailed = false;

@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import { FileUp, Plus, Trash2, Sparkles, ArrowRight, ClipboardPaste, RefreshCw } from 'lucide-react';
 import { api } from '../api.js';
 import { ChipInput, ChipSelect, Spinner, ErrorNote } from '../components/ui.jsx';
+import { SAMPLE_CV, SAMPLE_ANSWERS } from '../sample.js';
 
 const EMPTY = { name: '', email: '', headline: '', location: '', about: '', education: [], companies: [], skills: [], interests: [], highlights: [], lookingFor: [], sectors: [], cities: [] };
 
@@ -18,18 +19,26 @@ export default function Background({ onSaved }) {
   const [source, setSource] = useState(null);
   const [drag, setDrag] = useState(false);
   const fileRef = useRef();
+  const [params] = useSearchParams();
+  const sampleStarted = useRef(false);
 
   useEffect(() => {
     api.meta().then(setMeta);
+    if (params.get('sample') && !sampleStarted.current) {
+      sampleStarted.current = true;
+      parse(null, SAMPLE_CV, SAMPLE_ANSWERS);
+      return;
+    }
     api.getProfile().then((p) => p?.name && setProfile({ ...EMPTY, ...p }));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const parse = async (file, text) => {
+  const parse = async (file, text, extra = {}) => {
     setBusy(true); setError('');
     try {
       const p = await api.parseCv(file, text);
       setSource(p.source);
-      setProfile((prev) => ({ ...EMPTY, ...(prev || {}), ...p }));
+      setProfile((prev) => ({ ...EMPTY, ...(prev || {}), ...p, ...extra }));
     } catch (e) { setError(e.message); }
     setBusy(false);
   };
@@ -79,6 +88,7 @@ export default function Background({ onSaved }) {
         <div className="mt-4 flex flex-wrap justify-center gap-3 text-sm">
           <button className="btn-ghost" onClick={() => setPaste((v) => !v)}><ClipboardPaste className="h-4 w-4" />Paste text instead</button>
           <button className="btn-ghost" onClick={() => setProfile({ ...EMPTY })}>Fill it in manually</button>
+          <button className="btn-ghost" disabled={busy} onClick={() => parse(null, SAMPLE_CV, SAMPLE_ANSWERS)}><Sparkles className="h-4 w-4" />Use a sample CV</button>
         </div>
         {paste && (
           <div className="card p-4 mt-4 space-y-3">

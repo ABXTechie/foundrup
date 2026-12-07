@@ -8,6 +8,10 @@ let transporterPromise;
 async function getTransport() {
   if (transporterPromise) return transporterPromise;
   transporterPromise = (async () => {
+    // MAIL_TRANSPORT=json: nothing leaves the machine (used by the test suite and offline demos).
+    if (process.env.MAIL_TRANSPORT === 'json') {
+      return { kind: 'json', from: 'test@foundrup.local', inbox: 'test@foundrup.local', t: nodemailer.createTransport({ jsonTransport: true }) };
+    }
     if (process.env.GMAIL_USER && process.env.GMAIL_APP_PASSWORD) {
       return {
         kind: 'gmail',
@@ -30,7 +34,7 @@ async function getTransport() {
   return transporterPromise;
 }
 
-export const mailMode = () => (process.env.GMAIL_USER && process.env.GMAIL_APP_PASSWORD ? 'gmail' : 'ethereal');
+export const mailMode = () => (process.env.MAIL_TRANSPORT === 'json' ? 'json' : process.env.GMAIL_USER && process.env.GMAIL_APP_PASSWORD ? 'gmail' : 'ethereal');
 
 export async function sendTestEmail({ fromName, replyTo, intendedTo, founderName, subject, body }) {
   const { kind, from, inbox, t } = await getTransport();
@@ -42,5 +46,5 @@ export async function sendTestEmail({ fromName, replyTo, intendedTo, founderName
     subject: `[TEST] ${subject}`,
     text: banner + body,
   });
-  return { kind, deliveredTo: kind === 'gmail' ? inbox : 'Ethereal test inbox', messageId: info.messageId, previewUrl: kind === 'ethereal' ? nodemailer.getTestMessageUrl(info) : null };
+  return { kind, deliveredTo: kind === 'gmail' ? inbox : kind === 'json' ? 'local log (no email sent)' : 'Ethereal test inbox', messageId: info.messageId, previewUrl: kind === 'ethereal' ? nodemailer.getTestMessageUrl(info) : null };
 }

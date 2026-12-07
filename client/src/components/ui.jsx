@@ -27,6 +27,7 @@ export function ScoreRing({ score, size = 52 }) {
 
 export const STATUS = {
   draft: { label: 'Draft', cls: 'bg-slate-100 text-slate-600' },
+  scheduled: { label: 'Scheduled', cls: 'bg-indigo-100 text-indigo-700' },
   sent: { label: 'Sent', cls: 'bg-sky-100 text-sky-700' },
   replied: { label: 'Replied', cls: 'bg-emerald-100 text-emerald-700' },
   meeting: { label: 'Meeting set', cls: 'bg-violet-100 text-violet-700' },

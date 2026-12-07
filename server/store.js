@@ -4,7 +4,7 @@
 import dns from 'node:dns';
 import mongoose from 'mongoose';
 
-const STATUSES = ['draft', 'sent', 'replied', 'meeting', 'no_reply', 'not_interested'];
+const STATUSES = ['draft', 'scheduled', 'sent', 'replied', 'meeting', 'no_reply', 'not_interested'];
 export { STATUSES };
 
 const profileSchema = new mongoose.Schema(
@@ -24,9 +24,12 @@ const outreachSchema = new mongoose.Schema(
     userId: { type: String, required: true, index: true },
     founderId: { type: String, required: true },
     subject: String, body: String, notes: String,
-    status: { type: String, enum: STATUSES, default: 'draft' },
-    sentAt: Date, previewUrl: String,
+    status: { type: String, enum: [...STATUSES, 'sending'], default: 'draft' },
+    kind: { type: String, default: 'first' }, // which email the current draft is: first | followup | thanks
+    sentAt: Date, previewUrl: String, scheduledAt: Date, meetingAt: Date, lastError: String,
     history: [{ _id: false, status: String, at: Date }],
+    // every email actually sent, so follow-ups and thank-yous build on what was said
+    thread: [{ _id: false, kind: String, subject: String, body: String, sentAt: Date, previewUrl: String }],
   },
   { timestamps: true }
 );
@@ -102,4 +105,29 @@ export async function upsertOutreach(userId, founderId, patch) {
   const doc = { status: 'draft', ...existing, ...update, userId, founderId, _id: existing?._id || key(userId, founderId), updatedAt: new Date(), createdAt: existing?.createdAt || new Date() };
   mem.outreach.set(key(userId, founderId), doc);
   return clone(doc);
+}
+
+export async function deleteOutreach(userId, founderId) {
+  if (await db()) return (await Outreach.deleteOne({ userId, founderId })).deletedCount > 0;
+  return mem.outreach.delete(key(userId, founderId));
+}
+
+// Scheduled emails whose time has come, across all users.
+export async function listDue(now = new Date()) {
+  if (await db()) return Outreach.find({ status: 'scheduled', scheduledAt: { $lte: now } }).lean();
+  return [...mem.outreach.values()].filter((o) => o.status === 'scheduled' && o.scheduledAt && new Date(o.scheduledAt) <= now).map(clone);
+}
+
+// Atomically move an email from scheduled to sending, so two workers never send it twice.
+export async function claimScheduled(userId, founderId) {
+  if (await db()) return Boolean(await Outreach.findOneAndUpdate({ userId, founderId, status: 'scheduled' }, { $set: { status: 'sending' } }));
+  const o = mem.outreach.get(key(userId, founderId));
+  if (o?.status !== 'scheduled') return false;
+  o.status = 'sending';
+  return true;
+}
+
+export function _resetMemory() {
+  mem.profiles.clear();
+  mem.outreach.clear();
 }
